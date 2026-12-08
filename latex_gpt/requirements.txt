@@ -1,0 +1,4 @@
+torch==2.6.0
+matplotlib==3.10.9
+pandas==2.2.2
+streamlit==1.58.0

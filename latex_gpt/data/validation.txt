@@ -1,0 +1,1082 @@
+(-1)^{\varepsilon_{A}}(S_{A},S_{B})=f_{AB}^{D}S_{D}+(S,S_{AB})
+(-x-p)e^{-t},\qquad(-x+p)e^{t}
+(1-\Gamma^{0}\Gamma^{9})\epsilon=0,
+(1-\rho(|\xi|))a_{\alpha-k}(x,\xi)
+(1/2)|\rho|^{2}={\rho}\cdot\hat{H}.
+(C^{\prime}-s_{0}^{2})\varphi=\frac{n-2}{n+2}C\varphi
+(PJ-\varepsilon\alpha_{+}m)\Psi_{+}=0,
+(P^{0}+m)S^{0j}=m\hat{S}^{0j}
+(T_{\mu}(-1))_{11}=(T_{\mu}(1))_{22}
+(U(\Lambda,\alpha)\Phi)(x)=\Phi(\Lambda^{-1}(x-\alpha)).
+(Z_{m})_{\mathrm{cr}}^{3}={\frac{1}{6}}C_{IJK}p^{I}p^{J}p^{K}.
+(\Gamma_{div}^{(n)},S)=\sigma\Gamma_{div}^{(n)}=0.
+(\delta T_{0})_{2,2}(s_{2}-)=\delta T_{0}(s_{2}+).
+(\gamma^{\mu})^{T}=-C^{-1}\gamma^{\mu}C
+(\partial_{t}+3H+DI)H_{tt}+3a^{2}HH_{3}+Dd^{2}IH_{D}=0.
+(\partial_{t}+v\partial_{x})f(t,x)=-i\omega^{\prime}f(t,x)
+(\partial_{t}^{2}-\partial_{x}^{2})\phi(x,t)=0,
+(\psi_{+i}-\overline{{\psi}}_{-i})|_{x=0}=0
+(\tau,k)\rightarrow(\frac{\tau}{\lambda^{2}},\lambda k),
+(a*b)*v-a*(b*v)\in O(M),
+(a_{1}\Sigma_{1}+a_{2}\Sigma_{2})^{\gamma}e^{-\lambda},
+(a_{n-B}-b_{n-B})(1+\gamma(n-2B))=0.
+(p+1)F(1)F(2)\ldots F(p)G(1)G(2)\ldots G(p-2)=0.
+(p_{0})^{2}=(p_{1})^{2}+(q_{1})^{2}+(p_{2})^{2}+(q_{2})^{2}
+(p_{i})_{\alpha\beta}=\delta_{\alpha i}\delta_{\beta i}.
+(v_{\mu}^{a})^{2}=(D_{\mu}B^{a})^{2}+(E^{a})^{2}+(F^{a})^{2},
+(x,\phi)\to(g(x),\phi+\rho(g)+A\cdot(x-g(x))).
+(z(d_{1})z(b_{1})z(a_{2}))^{4}=\lambda^{4}z(d_{2})z(e_{2})
+({\nabla}^{2}-m^{2}(\eta))G(x,y,\eta)=\delta(x,y)
++t_{2}e_{1}r_{2}+t_{2}2e_{2}r_{3}+t_{2}e_{3}r_{4}
+-(1+y^{2})d\tau^{2}+{\frac{dy^{2}}{1+y^{2}}}+d\theta^{2}
+-\frac{1}{4e^{2}}\mathrm{tr}F_{\mu\nu}^{2},
+-\frac{1}{8z^{2}}+V^{\prime}(z)=F_{1}(z)F_{2}(z)
+-\frac{1}{\kappa}R(V,\omega)+L_{m}(V,\omega,matterfields)=M
+-\frac{N}{4}+\frac{1}{2}\leq Q\leq\frac{N}{4}-\frac{1}{2},
+-\frac{\eta^{2}\alpha}{\alpha+N}<\gamma<0
+-\frac{\pi}{2a}\leq k_{\mu}<\frac{\pi}{2a}.
+-\hat{L}(\Psi^{(0)}+\frac{1}{M}\Psi^{(1)})\Psi^{(2)}
+-i\vec{\gamma}\cdot\hat{n}\psi=e^{\Gamma}\psi
+-m^{2}\equiv K^{2}+nK=1,
+-{\frac{1}{g_{YM}^{2}}}k^{-1}(\sqrt{1-k\dot{U}^{2}}-1),
+0=(\partial_{x}^{2}+\partial_{y}^{2})\Phi
+0=-q_{n}+s_{n}-q_{n-1}\frac{h_{n}}{h_{n-1}}.
+0=\delta R_{ab}=-\frac{1}{2}\Delta_{L}h_{ab}
+0\leq\alpha\leq\frac{1}{2}
+0\to V_{2}\to V\to V_{3}\to0,
+1)c(+)hFf(m)11882059yFd(2)12082075yFg(
+144\mu_{i}^{2}=\rho_{I(i)}^{2}
+1=\zeta(x_{H})\equiv\zeta_{B}(x_{H})+\zeta_{F}(x_{H}).
+1\to\bar{B}_{n}(\Sigma_{g})\to M_{g,n}\to M_{g,0}\to1,
+2FG_{\mu}^{\nu}+\theta_{\mu}^{\nu}=16\pi T_{\mu}^{\nu(m)}
+2\chi+2sB+\beta\phi=0,
+2\kappa_{11}{}^{2}T_{3}{\tilde{T}}_{6}=2\pi n
+2\omega t+\xi_{+}^{(1)}+\xi_{-}^{(1)}
+2\pi\omega_{i}=\frac{L_{2i-2}L_{2i-1}}{N_{i}}
+2g_{E}-2=(E+K_{\tilde{X}})\cdot E.
+<H_{J}>=<\sum_{x=1}^{N}(-\frac{1}{2}L_{x}R_{x})>
+<T_{\gamma}>\sim e^{-e^{2}(S-S^{2}/V)\nu^{2}/2}.
+<\hat{Q}^{2}>=<\psi|\hat{Q}^{2}|\psi>
+<\xi,\eta>_{A}\zeta=\xi<\eta,\zeta>_{\hat{A}}.
+<n_{k}>=\frac{\xi}{1-\xi}-\frac{M\xi^{M}}{1-\xi^{M}},
+A(Q_{0}\tilde{E})=I+K_{2},\quad K_{2}\in L^{-\infty},
+A(s,t)\sim\sum_{poles}\frac{s^{\alpha(t)}}{t-M_{t}^{2}}
+A=A_{CFT}+\sum_{i}\lambda_{i}\int\Phi_{i}(x)d^{2}x.
+A=\frac{\Lambda}{3\rho^{2}}(\rho-r_{1})(\rho-r_{2}),
+ABC\ldots Z\varphi\equiv A(B(C\ldots(Z\varphi)\ldots))\quad.
+A^{\mu}=(Ez,-Hy,0,0),\qquad B^{\mu}=(Hz,Ey,0,0).
+A_{(1),1}^{\mathrm{self}}=A_{(2),1}^{\mathrm{self}}=0.
+A_{(m)\mu}=(0,0,1,0)cos[\omega(t-z)]/\omega.
+A_{0}(x,\tau)=-\frac{2\pi}{gL\beta}x
+A_{2n-1,m}^{+}=-A_{2n-1,m}^{-}=\frac{1}{2}\delta_{n,m},
+A_{\bar{z}^{\prime}}^{\prime}=0.
+A_{\mu}(x)=4\pi{\tilde{\lambda}}_{\mu}(x),
+A_{\mu}(y)\rightarrow A_{\mu}(y)+\partial_{\mu}\Lambda(y).
+A_{\mu}=\frac{1}{N}g\partial_{\mu}g^{-1}.
+A_{\mu}^{a}\to A_{\mu}^{a}+(D_{\mu}\theta)^{a}
+A_{\theta}(t)\equiv1+(t^{2}-1)(1-e^{2\theta}).
+A_{a}=o(r^{-1})\quad\mathrm{for}\quad r\to\infty.
+A_{h}=2\pi\sum_{i}^{g}(u_{i}\alpha_{i}-v_{i}\beta_{i}).
+A_{i}(x)\rightarrow\lambda A_{i}(\lambda x),
+A_{n}H_{n}(x)\beta e^{-\frac{1}{2}(\beta x)^{2}}
+A_{w}=\frac{2bz|z|^{2}}{1+|z|^{2}}=\frac{2b}{w(1+|w|^{2})}.
+B(\mu_{i})=0,\quad\pi_{i}=A(\mu_{i}),\quad i=1,\ldots,K.
+B(w)=\sum_{\alpha=0}^{n}s_{\alpha}w^{n-\alpha}.
+B=\frac{-(\alpha k^{2}+n^{2})}{k\cdot n}C
+B[x_{1},x_{2}]=\frac{i}{\nu}(1-n|v\rangle\langle v|),
+B\rightarrow B_{U}=UBU^{-1},\quad U\in G,
+B_{ij}=-B_{ji},\qquad B_{ii}=0,
+B_{nl}^{-1}=\frac{1}{a(n)}\delta_{nl}-\frac{a(0)}{a(n)Qa(l)},
+B_{p}\rightarrow B_{p}+\delta\alpha_{p+1}
+B_{q}(u)=
+B_{r,s}^{(L,p)}=F_{r,s}^{(L,p)}.
+C(x,\alpha,\tau)=C(x,\alpha,\frac{a\tau+b}{c\tau+d}).
+C=1+6({\frac{h}{\pi}}+{\frac{\pi}{h}}+2).
+C_{2k}({\bar{l}})=N^{2k+1}\int_{0}^{1}dx{\bar{h}}^{2k}(x)
+C_{\infty}=0.0221(13),\qquad B=0.055(19),
+C_{\mu}^{a}=\frac1gf^{abc}\partial_{\mu}m_{i}^{b}m_{i}^{c}
+C_{ij}^{(+)}=J^{l}{}_{k}R^{{(+)}k}{}_{lij}
+C_{i}^{a}=C_{ij}B_{j}^{a}.
+D(Q^{2})\propto1+d_{1}\bar{a}^{\mathrm{eff}}(Q^{2})
+D=-m^{2}\Delta+3=-\Delta|_{x}+3,
+D=\frac1{\sqrt{\dot{x}^{2}}}\frac d{d\tau}
+D[A]=\gamma_{\mu}(i\partial_{\mu}+eA_{\mu})+im.
+D^{2}L=\bar{D}^{2}L=0
+D^{\lambda_{1}\rho_{1}}\dots D^{\lambda_{A}\rho_{A}}
+D_{-}=i\bar{\partial}
+D_{C_{1}}\cdot D_{C_{1}}=-1
+D_{X}W(X,A,B)=\mathrm{Tr}(AB)W(X,A,B)
+D_{\mu}D^{\mu}\varphi+m\varphi=0.
+D_{\nu}F^{\mu\nu}(x)=-4\pi g\bar{\psi}(x)\gamma^{\mu}\psi(x),
+D_{\nu}F_{\mu\nu}=(\partial_{\nu}f_{\mu\nu}^{i})n_{i}.
+D_{n}:=R_{n}^{\prime}-A_{n}^{\prime}=R_{n}-A_{n}
+D_{s}=\gamma^{\rho}\hat{\nabla}_{\rho}
+Df\equiv\int_{-\pi}^{\pi}D(x,y)f(y)dy
+E(Q)_{_{1D}}\simeq\sqrt{2}Q+{\frac{1}{\sqrt{2}}}
+E(\vec{p})=\sqrt{(\vec{p})^{2}+m^{2}}.
+E(r)=4\pi\int_{0}^{r}{\varepsilon(t)t^{2}dt}=3V(r)p(r),
+E=\frac{9-p}{2}\tilde{w}_{p}V_{p}N^{2}\lambda^{-2}r_{0}^{7-p}
+E=e(1+4\theta_{1}e),\quad
+E_{13}^{CPV}(s,t)={\frac{iL^{2}}{\beta}}\delta(s+t+2\beta),
+E_{4s}=2(Q+Q^{-1})+\xi_{1}+\xi_{1}^{-1}+\xi_{2}+\xi_{2}^{-1}
+E_{C}R=\frac{1}{\pi}S\Delta=\frac{1}{\pi}S_{C}.
+E_{E}+E_{C}=-\frac{d-2}{8\pi}\Omega_{d-2}M.
+E_{\varphi}^{ren}=E_{\varphi}-E_{\varphi}^{div}.
+E_{ij}v_{k}=\delta_{jk}v_{i}.
+Ei(u)=\int_{u>0}^{\infty}\frac{e^{-y}}{y}dy.
+F(T=kink)=\frac{2\pi\sqrt{2}}{g}T_{0}^{2}\delta(x)
+F(m-j,j+m+1,m-m^{\prime}+1,\gamma^{*}\gamma)=
+F(x)=Re\int_{0}^{\infty}{e^{-u/x}log(1-u)du}
+F(xe^{\pi i/2})=(-1)^{m+1}e^{\nu\pi i}F(xe^{-\pi i/2})
+F[C]=S[C_{1},C]
+F[\omega]=f(\omega^{-1}(x)\partial_{\mu}\omega(x))
+F^{(3)}=2\beta dx^{+}d\tilde{x}^{1}d\tilde{x}^{2},
+F^{\alpha}=dA^{\alpha}+C^{\alpha}+L^{\alpha},
+F^{\mu\nu}(x)=\int_{-\infty}^{\infty}d\tau f^{\mu\nu}(x,\tau)
+F^{nondisp}=\frac{(n-1)^{2}}{4\pi a^{4}}0.01907
+F_{(p)}=\sum_{m=0}^{p}(c_{a}^{*})^{m}(y_{a})^{p-m}F_{m,p-m}
+F_{0}(z)=\tilde{z}^{-1/2}\tilde{F}_{0}(\tilde{z}).
+F_{0}^{*}=F_{0},\qquad\kappa_{+}^{*}=\kappa_{-}.
+F_{12}=-F_{21}=\frac{2\pi im}{n-m\theta}.
+F_{3}={u}^{A}D_{A}+{\bar{u}}^{\dot{A}}{\bar{D}}_{\dot{A}}=0,
+F_{L}^{l}F_{L}^{m}=F_{L\mu\nu}^{l}F_{L}^{m\mu\nu}=0
+F_{\mu\nu}=0\quad\mathrm{and}\quad G_{\mu\nu\lambda}=0
+F_{ab}=F_{\bar{a}\bar{b}}=0,\qquad g^{a\bar{b}}F_{a\bar{b}}=0.
+F_{a}=<0|\phi_{\bar{a}}(0)|\beta>_{a}=\frac{1}{\sqrt{2}}.
+F_{ij}=f^{-2}h_{ik}h_{jl}F^{kl}+2F_{0[i}\omega_{j]}.
+F_{i}(\alpha_{2})=\frac{1}{a_{i}\alpha_{2}+b_{i}},
+F_{mm^{\prime}}^{ij}=R_{m}^{ij}R_{m^{\prime}}^{ij}
+F_{p-2}|_{u=u_{0}}=\frac{dF}{dN_{p-2}}\delta N_{p-2},
+G(x,y)=\sum_{n}(-1)^{n}\frac{1}{E_{n}}\phi_{n}(x)\phi_{n}(y).
+G=K\cdot H=K(k_{m})\cdot H(h_{s}),
+G[x,x^{'}]=\sum_{n=-\infty}^{\infty}e^{2i\pi n\Phi}K_{n},
+G^{(a)}=\bar{C}^{a}\Phi^{a},\quad G^{(i)}=\bar{C}^{3}\Psi^{3},
+G_{AB}=g_{\mu\nu}x_{,A}^{\mu}x_{,B}^{\nu}
+G_{MN}\to e^{4D/(d-2)}G_{MN},
+G_{N}^{+}(x)=(x-\phi_{N})G_{N-1}^{+}(x)-y_{N}G_{N-2}^{+}(x).
+G_{\mu}^{(0)}(p,q)=q_{\mu}-p_{\mu}.
+G_{k}^{(\infty,i)}(n,m_{1}^{2},m_{2}^{2},m_{3}^{2},m_{4}^{2})
+G_{n-1}=\frac{(n-3)}{2}G_{n}\sigma_{n}
+G_{s}=g_{s}\sqrt{1-e^{2}+\frac{gb^{2}}{g_{2}}}
+H(\vec{x},t)=\frac{\dot{a}(\vec{x},t)}{a(\vec{x},t)}
+H(a,a^{*})={\frac{p^{2}}{2m}}+V(q)
+H(x^{m})=1+\frac{1}{6V_{7}}\frac{\alpha}{r^{6}},
+H(y)=a-by^{2}-2mAy^{3}-q^{2}A^{2}y^{4}
+H(z_{1},\cdots,z_{N})=(S_{nN}F)(z_{1},\cdots,z_{N}),
+H=1+Q|x_{D-1}|=1\pm\sqrt{-{\frac{\Delta\Lambda}{2}}}|x_{D-1}|,
+H=[SU(3)\times SU(2)\times U(1)]/[Z_{3}\times Z_{2}]
+H=\frac12p^{2}+V(x)+L(x)N.
+H=\frac{1}{2m}g^{ij}p_{i}p_{j}+V(q)
+H=\frac{1}{2}\mathrm{tr}M^{2}+\frac{g}{N}\mathrm{tr}M^{4}
+H=\frac{1}{2}p^{2}+\frac{1}{2}m^{2}x^{2}+\lambda x^{4}.
+H=\sum_{k}\epsilon_{k}n_{k}.
+H\propto\phi^{-\frac{(1+\eta)n_{\phi}+n_{\partial}-3}{1+\eta}}
+H^{\prime}=\tilde{H}+\frac12\Delta^{ab}C_{a}^{0}C_{b}^{0},
+H_{0}^{g}=i\int dxC(x)\bar{C}_{+}^{\prime}(x)
+H_{D}=\lambda^{\mu}(\tau)H_{\mu}(\tau),
+H_{R}|z\rangle=\frac{1}{2}(2\sqrt{2}zQ_{R}-2z^{2}+1)|z\rangle.
+H_{\alpha\beta}^{0}=
+H_{can}=P^{M}\dot{X}_{M}+\Pi^{(U)ab}\dot{U}_{ab}-L
+H_{m}(v)=\int h_{m}(v_{1}(x),v_{1}^{\prime}(x),v_{2}(x),...)dx
+I(n)=\int_{C}{d^{n}}{\eta}D_{c}^{(n)}(\eta,{\eta})
+I=(1-\zeta^{s})(1-\zeta^{r})\int_{0}^{1}d\hat{x}_{1}\hat{x}
+I=-{\frac{1}{16\pi}}\int d^{4}xg^{1/2}(R-2\Lambda)
+I_{0}=\frac{1}{2}(J_{11}-J_{22}+J_{33}-J_{44})
+I_{YM}=\int d^{3}x\frac{-1}{2g^{2}}TrG_{ij}^{2}.
+I_{\nu}(k^{\prime}u)=e^{-i\nu\pi/2}J_{\nu}(ik^{\prime}u)
+I_{j}-I_{j-1}+k_{j}-k_{j-1}=1,\qquad j=1,2,\ldots,m
+I_{m,n}\simeq\frac{m}{2n}\sim e^{s_{r}-s_{h}}.
+I_{tot}=I_{EH}+I_{\Psi}+I_{matter},
+J_{0}(qR)=\frac{1}{\zeta}J_{1}(qR)
+J_{3}=\frac{1}{2}(q^{2}D+Dq^{2})-q_{x}D^{-1}q_{x}
+J_{F}=e^{-\frac{1}{2\pi}\int d^{2}x(\partial_{\mu}\phi)^{2}}.
+J_{\alpha}+J_{\gamma}=nh,\qquad n=0,\pm1,\pm2,\cdots.
+J_{\mu}^{f}=:{\bar{\psi}}^{(0)}(x)\gamma_{\mu}\psi^{(0)}(x).
+J_{ab}(\phi)=D_{abc}\phi_{c}
+J_{ij}=L_{ij}+\frac{1}{2}\Sigma_{ij}
+J_{z}\equiv L_{z}+{\frac{1}{2}}\Sigma_{z},
+K=-\frac{2(\frac{d-1}{2}+m)!}{(m-1/2)!\pi^{d/2}}
+KE^{\alpha}=(E^{-\alpha})^{+}K,
+K^{\epsilon^{\prime}}=\tilde{M}K^{\epsilon}M^{-1}\quad.
+K^{i}=\frac{1}{8}\epsilon^{ijklm}M_{jk}M_{lm}=0.
+K_{-{\frac{1}{2}}}(z)=\sqrt{\frac{\pi}{2z}}e^{-z}
+K_{\frac12-m}(kx_{0})-i\frac{\hat{k}}{k}K_{m+\frac12}(kx_{0})
+L(x)=\bar{\psi(x)}(\frac{1}{2}L_{ab}\Gamma^{ab}+m+1)\psi(x)
+L=(\frac1{\sqrt{g}})\delta(\vec{\phi}(x)).
+L=-\int d\eta_{0}\langle\chi|Q|\chi\rangle.
+L=D^{k+2}+(k+2)\sum_{i=0}^{k}v_{i}D^{i}
+L=\int d^{3}x\epsilon_{ijk}x^{j}T^{0k}
+L=\int d^{3}x\vec{A}_{V}\cdot\vec{B}_{N}
+L=c\int_{\lambda_{a}}^{\lambda_{b}}d\lambda\rho(\lambda).
+L={\frac{1}{3!}}\partial_{[m}B_{np]}\partial^{[m}B^{np]}.
+L_{CS}{^{\pm}}=I\pm i{\frac{1}{2}}\tilde{I}.
+L_{i_{1}}^{j_{1}}(t_{1})\cdots L_{i_{m}}^{j_{m}}(t_{m})v
+L_{n}=N_{n}+\frac{n+1}{2}M_{n},\quad G_{r}=P_{r}-iQ_{r}.
+L_{z}=L-a\epsilon^{\mu\nu\lambda}P_{\mu}n_{\nu}p_{\lambda},
+M=2\frac{\kappa}{2\pi}\frac{\Sigma}{4}+\Phi Q,
+M=M(\lambda),\qquad\lambda=\lambda(x^{i}),
+M^{2}=2(N_{L}-\delta_{L})=2(N_{R}-\delta_{R}),
+M^{2}=4(p_{R}^{(16)})^{2}+8(N-1),
+M^{2}=8e^{K}|C^{3}|^{2}=8e^{K}|T_{-}|^{2}.
+M^{2}\sim\frac{S}{R}E(S,S)
+M^{ab}=M_{free}^{ab}+M_{int}^{ab}
+M_{-\Lambda}=AM_{\Lambda}A^{-1}.
+M_{2}^{(\pm)}(0)=\sum_{\ell=1}^{6}c_{\ell}=0,
+M_{J}\cdot\mathbf{c}^{J}=\mathbf{d}^{J}
+M_{\Gamma}^{I}=Pexp\int_{\Gamma}A^{I}.
+M_{ab}M_{cb}=\delta_{ac},
+M_{ij}(q(i\pi s_{n}),\bar{q}(i\pi s_{n}))\sim y_{i}(n)y_{j}(n)
+M_{i}=\Gamma_{\gamma_{i}}T^{k_{i}}\Gamma_{\gamma_{i}}^{-1}
+M_{i}=u_{i}^{-1}C_{i}u_{i}.
+N\sim\frac{1}{\sqrt{1-e^{2}}},
+N^{+}(l)=\frac{a}{\sqrt{(l+1)(2l+n+1)}},
+N_{22}^{+}(x,y,a,b)=B(x,y,a,b)+F(x,y,a,b),
+N_{\mathrm{deg}}={\frac{bA}{2\pi}}
+N_{cliques}\approx r_{0}/2\cdot\langle Z_{r^{\prime}}\rangle
+N_{tot}(m)=\frac{{\mathcal{N}}z_{l}}{\pi}q
+O_{12}(O_{13}O_{23})=O_{23}(O_{13}O_{12}),
+P(S_{2}|S_{1})\equiv\mu(S_{1}\cap S_{2})/\mu(S_{1})
+P(\varphi)=e^{-S(\varphi)+S_{0}},
+P\delta X-\tilde{P}\delta{\tilde{X}}=\delta F
+P\rightarrow\rho P^{-1},\qquad Q\rightarrow i\Omega,
+P_{\alpha}=\int_{Q\in\Delta_{\alpha}}dQ|Q\rangle\langle Q|,
+P_{\beta}P^{\beta}=0,\quad\beta=1,2\dots,12
+P_{\mu}^{-\nu}P_{\nu}^{-\mu}=4(-k^{2}+l^{2}+n^{2})
+P_{l}^{-m}(x)=(-1)^{m}\frac{(l-m)!}{(l+m)!}P_{l}^{m}(x)
+Q(\lambda p_{1},\bar{p}_{1})=\lambda^{k}Q(p_{1},\bar{p}_{1}),
+Q(f)={\frac{1}{2}}\alpha(f)+F(f).
+Q(y,z)=p^{2}y(1-y)+q^{2}z(1-z)-2(p\cdot q)yz-m^{2}.
+Q=Q_{1}^{-1}Q_{2}\qquad,\qquad q=q_{1}^{-1}q_{2}\qquad,
+Q=q^{\mu}\sigma_{\mu}=q_{\mu}\sigma^{\mu}
+Q={\dot{x}}_{i}\psi_{i}\quad.
+Q^{2}=H
+Q_{+}^{a}|B\rangle=(Q^{a}-M_{ab}\tilde{Q}^{b})|B\rangle=0
+Q_{0}=\Pi_{\mu}\psi^{\mu}=\Pi_{i}\psi^{i}+\Pi_{a}\psi^{a}
+Q_{1}+Q_{2}+Q_{3}=\frac{1}{6}(R_{1}+R_{2}+R_{3})
+Q_{3}\equiv{\tilde{Q}}_{3}+(z-{\frac{1}{2}})
+Q_{R,L}^{i}={\frac{1}{\sqrt{2}}}(Q_{i}\pm Q_{i+2})
+Q_{R}(\Lambda^{b_{0}})=\sum_{i=1}^{n}\mu_{i}-\mu_{G}.
+Q_{R}=P_{0}QP_{0}+P_{0}QP_{1}(E-H)^{-1}P_{1}HP_{0}.
+Q_{a1}=-Q_{a2}=Q_{r1}=Q_{r2}={\frac{1}{\sqrt{2}}}
+Q_{a}=\sum_{i=0}^{N-1}\frac{Q_{a,i}}{N_{a}^{i}}
+Q_{rs}Q_{pq}=\alpha^{s\cdot p-r\cdot q}Q_{pq}Q_{rs},
+R-{\frac{1}{2}}(\nabla\Phi)^{2}-{\frac{1}{2}}\nabla^{2}\Phi=0.
+R=\frac{d(d-1)k}{a^{2}},
+R=e_{m}^{\mu}e_{n}^{\nu}R_{\mu\nu}{}^{mn},
+R=z^{\alpha}(1-z)^{\beta}F(z)\quad,
+R^{\mu\nu}-1/2g^{\mu\nu}R=\Lambda g^{\mu\nu}-8\pi GT^{\mu\nu},
+R_{*}(M,g)\simeq\frac{1+\sqrt{1+3\lambda^{2}}}{\lambda}
+R_{12}={\frac{1}{r_{3}}}({r_{1}r_{2}+r_{1}r_{3}+r_{2}r_{3}}),
+R_{12}M_{1}M_{2}=M_{2}M_{1}R_{12}\quad,
+R_{MNPQ}=-g^{2}(g_{MP}g_{NQ}-g_{MQ}g_{NP}).
+R_{\mu\nu}-\frac{1}{2}g_{\mu\nu}R=8\pi G(T_{\mu\nu})_{eff}
+R_{\mu\nu}=\kappa\Lambda h_{\mu\nu},
+S(\nu,k)=\frac{M^{(+)}(\nu,k)}{M^{(-)}(\nu,k)},
+S(\varphi)=S(\varphi,\rho\rightarrow\infty)
+S:=\frac{4\pi}{e^{2}}+i\frac{\theta}{2\pi}
+S=-\sum_{a}[(\beta/N^{2})T_{a}-(\alpha/N^{2})V_{a}^{2}]
+S=S_{bulk}+S_{source}^{(p)},
+S=\beta H_{\infty}-(I_{v}+I_{b}+I_{ct})
+S=\frac{1}{\sqrt{32|k|}}\frac{A}{4G}
+S=\frac{2\pi l}{n}\sqrt{|\frac{E_{c}}{k}|(2(E-E_{q})-E_{c})},
+S=\int d^{2}x[e^{\lambda}R-V(\lambda)],
+S=\int_{M^{2}}^{}d^{2}z\sqrt{-g}f(R),
+S=\int_{X}L\sqrt{g}d^{D}x=\int_{X}\delta(\vec{\phi}(x))d^{D}x.
+S[x]\to\frac{1}{4}\int_{0}^{T}{dt\dot{x}^{2}}(t)+S[x^{cl}],
+S^{(\infty)}=<B^{\mu\nu}F_{\mu\nu}^{(\infty)}>
+S^{+}e^{i\beta\phi(0)/2}+S^{-}e^{-i\beta\phi(0)/2}
+S^{\mu\nu}=(\eta^{\alpha\beta},-\delta^{ij}).
+S^{j}(z^{-1}v_{\lambda})=(z^{-1}D^{j})v_{\lambda}.
+S^{p+1}=S_{0}^{p+1}+S_{int}^{p+1}
+S_{J}=\int d^{4}x\int d^{4}yJ(x,y)\bar{\psi}(x)\psi(y),
+S_{M}=-M\int\sqrt{-{\bar{g}}_{\mu\nu}dx^{\mu}dx^{\nu}}.
+S_{SAdS}=\pi r_{+}^{2}\qquad.
+S_{SB_{s}}(\vartheta_{1}-\vartheta_{2})
+S_{YM}=-\frac{1}{2}\int_{M}Trace(F_{\mu\nu}F_{\mu\nu}).
+S_{\Gamma}=\int d^{2}\sigma[p_{A}\dot{q}^{A}-H(q,p)]
+S_{\mathrm{matter}}\leq S_{0}.
+S_{\mu\nu}=-\frac{V}{2}e^{\lambda\phi/2(D-2)}q_{\mu\nu}.
+S_{ij}(\theta)S_{ji}(-\theta)=1\quad,
+S_{int-oc}=\int\Psi(\Phi+\Phi^{2}+\Phi^{3}+\cdots).
+S_{i}=-\frac{i}{2}\epsilon_{ijk}\psi_{j}\psi_{k}.
+S_{open}=\int[AQA+A^{3}]
+S_{t}(x_{1}+k_{1}L_{1},x_{2}+k_{2}L_{2})=S_{t}(x),
+T(X)=a+\sum_{i=1}^{26}u_{i}X_{i}^{2},
+T(z)={\frac{\alpha z+\beta}{\gamma z+\delta}},
+T=\frac{\lambda}{2\pi}.
+T=\sum_{i}q_{i}e^{-\frac{8}{p-7}\Omega(y_{i})}
+T\partial/\partial T[g_{R}Z_{B}^{-1/2}\mu^{\varepsilon}]=0,
+T^{2}M_{11}-T(1+CI^{-1}M_{11})+M_{11}=0.
+T^{\alpha}{}_{\alpha}=2V,
+T_{1}^{N}(K)W^{K-1,N-K+1}L_{2}^{N-K+1}T_{2}^{N}(K)=
+T_{2}^{(A)}=g_{A}^{-1}T_{2}^{(M)},
+T_{3}^{(B)}={\frac{1}{2\pi}}(T_{1}^{(B)})^{2}.
+T_{AB}^{(i)}=L_{\Lambda_{i}AB}(\phi)H^{\Lambda_{i}}
+T_{H}=\frac{\mu}{\pi r_{e}},
+T_{H}={\frac{\epsilon}{4\pi r_{+}}},
+T_{\ldots AB\ldots}=T_{\ldots(AB)\ldots}+T_{\ldots[AB]\ldots}.
+T_{\mathrm{hor}}=\frac{\kappa}{2\pi}.
+T_{dec}=\sqrt{\frac{3}{(d-2)\pi}}|_{d=4}\sim0.69.
+T_{i}(s)=-\frac{i}{2}\sigma_{i}f_{i}(s)
+TrW(z_{2},w)W(w,z_{2})W(z_{1},w)W(w,z_{1})
+U(R)={\frac{4\sqrt{2}m^{3}}{\lambda}}e^{-2\sqrt{2}mR}
+U(\lambda)=-\frac{\lambda^{2}}{2}-\frac{\mu^{2}}{2\lambda^{2}}
+U(h)=f(h)\Gamma(1+u(1-2h)),
+U.g(Q,S)=g(\nabla_{U}Q,S)+g(Q,\nabla_{U}S)
+U=U_{(+)}U_{(0)}U_{(-)},U_{(\pm)}\in G_{\pm},U_{(0)}\in G_{0}.
+U=\frac{1}{N^{2}}\sum_{x}\mathcal{U}(x)\Delta(x),
+U_{-a}\equiv\Sigma_{+}(U_{+a}).
+U_{\mu}^{-1}p_{\nu}U_{\mu}=(1-2\delta_{\mu\nu})p_{\nu}.
+V(T(t))\approx\frac{1}{\sqrt{b}e^{t/T_{0}}}.
+V(\phi)=-\frac12\phi^{2}+\frac{g}{4}\phi^{4}.
+V(\phi)=\frac{\lambda}{4}(\phi^{a}\phi^{a}-v^{2}),
+V(\phi=2\pi)V^{-1}(\phi=0)=-1.
+V(q)=\frac{\alpha}{q}+f(q),
+V(q)=\frac{\alpha}{q}e^{-\beta q}
+V(r)=\alpha r+\beta+{\frac{\gamma}{r}}+O(1/r^{2})\quad.
+V(x)=\prod_{i<j}(x_{i}-x_{j})
+V(z)=\frac{-\frac{1}{2}+\frac{19}{4}z^{2}}{[1+z^{2}]^{2}}.
+V=-\Lambda e^{-2\sqrt{2}b\phi}\sigma^{2}.
+V=K^{i\bar{j}}(D_{i}W)\overline{{(D_{j}W)}},
+V=\frac{1}{2}\sum_{m=1}^{B}\omega_{m}^{2}\phi_{m}\phi_{m}
+V^{M}=\frac{1}{2}G^{MN}\partial_{N}W.
+V^{c}(p)=-\int_{qk}4w(p+q)w(k-{\frac{q}{2}})S_{RR}(p+q)R(k,q),
+V_{-1/2}[u_{a}]=u_{a}V_{-1/2}^{a}=e^{-\phi/2}(u_{a}S^{a}),
+V_{D}={\frac{1}{2g^{2}}}D^{a}D^{a}
+V_{a\mu}^{\prime}(x)=\chi^{1/2}(x)V_{a\mu}(x)
+V_{n}=\alpha_{n}\frac{\sigma^{n}}{M_{\mathrm{pl}}^{n-4}}
+W(\Phi)=\frac{m}{2}\Phi^{2}+\frac{g}{3}\Phi^{3}.
+W(m)=2\pi n,\quad n\in N_{0}
+W(z_{1},z_{1})=R_{U(1)}R_{SU(2)}A
+W=TrY^{k+1}+\sum_{j=1}^{k}M_{j}qY^{k-j}q.
+W^{0}(x)={\frac{m}{4\pi\sqrt{x^{2}}}}K_{1}(\sqrt{x^{2}}m),
+W^{rt}W_{ts}=\Pi_{s}^{r},\qquad W^{rs}\chi_{s}^{\alpha}=0.
+W_{1}=X_{1}^{12}+X_{2}^{12}+X_{3}^{12}+X_{4}^{4}+X_{5}^{2},
+W_{Y}=e^{K_{mod}/2}\frac{1}{3}Y_{IJK}C^{I}C^{J}C^{K},
+W_{\mu}\rightarrow e^{-i\Lambda}W_{\mu}
+W_{k,\mu}(z)\sim e^{-z/2}z^{k},
+W_{t}+N_{z}=0,\qquad N_{t}+P_{z}=0,
+X(z)=a(z)^{-3/2}\chi(z).
+X(z,\bar{z})=X_{L}(z)+X_{L}(\bar{z}),
+X=(x_{a}+x_{b})/2,\qquad x=(x_{a}-x_{b})/2\sqrt{2}.
+X^{\alpha\beta\mu\lambda}{}_{,\lambda\alpha}=0
+X^{\mu}(\sigma,\tau)=\sum_{n}X_{n}^{\mu}(\tau)e^{in\sigma},
+X^{\mu}=\xi x{^\mu_{1}}+(1-\xi)x{^\mu_{2}},
+X_{-}^{0}\equiv X_{-}^{0}(\tau_{1})=X_{-}^{0}(\tau_{2})=...,
+X_{\alpha}L=D\Omega_{\alpha},\qquad\alpha=1,\ldots,10,
+X_{\mathrm{(conventional)}}^{\mu}=F^{\mu\nu}k_{\nu}
+X_{\tau\tau}^{\mu}-X_{\sigma\sigma}^{\mu}=0,
+X_{f}^{i}=\frac{\partial f}{\partial z^{j}}\omega^{ji}.
+Y(a,z)Y(b,w)=Y(Y(a,z-w)b,w).
+Y^{\pm\mu}=2\pi\alpha^{\prime}P^{\mu}\mp X^{\mu}
+Yc_{1}=c_{1}Y+q^{4}I-q^{2}\lambda YK,
+Z(m^{2}=1,g)=\sum_{n=0}^{\infty}(-g)^{n}z_{n},
+Z(t)={\frac{1}{(\hbar vt)^{3}}}.
+Z(x=1/f)=\int_{0}^{+\infty}ds\tilde{B}(s)e^{sx}
+Z=\int{\mathcal{D}_{\tilde{g}}}(Y,\psi,\eta)Z[Y,\psi,\eta]
+Z={\frac{1}{2}}K^{\mu\nu}p_{\mu}p_{\nu}
+Z={\frac{1}{4}}\sum_{k,l,m,n}Z(f^{k}g^{l},f^{m}g^{n})
+Z^{(0)}(j)-1=j^{2}[Z^{(0)}(j)]^{2}.
+Z^{1/2}(\Phi)\partial_{\mu}\Phi=\partial_{\mu}\varphi_{1},
+Z^{3,4}(2\pi)=\alpha^{k}Z^{3,4}(0),\qquad\alpha=e^{2\pi i/N},
+Z_{0}(t,t^{\prime})\sim\frac{1}{(4\pi(t+t^{\prime}))^{n/2}}
+Z_{1}=-\tau TR\Omega(1+x^{2T})^{\Omega-1}{x^{2(T-1)}}
+Z_{BC}[\Delta]=\sum_{c}A_{BC}(\Delta,c),
+Z_{class}(E,T)=Z_{class}(T,E),
+Z_{m}=\frac{|y|^{-2d}}{(Im\omega)^{d/2}}
+[(\Delta_{2}+d_{x})c_{m}]({\tilde{H}}^{1})^{k}=0
+[-\nabla^{2}+\xi R]\varphi_{N}(x)=\sigma_{N}\varphi_{N}(x)
+[A_{i},[A_{i},A_{j}]]=-i\alpha\epsilon_{jkl}[A_{k},A_{l}].
+[B_{F}(m),B_{F}(n)]=(m-n)B_{F}(m+n)
+[E_{+},E_{-}]=2H,\quad\quad[H,E_{\pm}]=\pm E_{\pm}
+[G^{a}(x),G^{b}(y)]=i\delta(x-y)f^{abc}G^{c}(y)
+[H_{m}^{i},E_{n}^{\alpha}]=\alpha^{i}E_{m+n,0}^{\alpha}
+[J,K_{l}]=i\epsilon_{ln}K_{n},
+[L^{ij},L^{kl}]=\Omega^{i(k}L^{l)j}+\Omega^{j(k}L^{l)i}
+[L_{0}^{\mathrm{m}},L_{-2}^{\mathrm{m}}]=2L_{-2}^{\mathrm{m}},
+[M_{0},M_{\pm}]=[M_{+},M_{-}]=0.
+[P_{l},J]=-i\epsilon_{ln}P_{n},
+[Q_{i},Q_{j}]_{+}=2\delta_{ij}H,\quad(i,j=1,2,\ldots,N),
+[W_{0}]=2E_{1}+E_{2}+E_{3}+nF,\qquad[W_{F}]=(17-n)F
+[W_{Z}]=\frac{1}{2}q_{*}[W],
+[\hat{M}_{i},\hat{M}_{j}]=i\epsilon_{ijk}\hat{M}_{k},
+[\hat{q}_{n},\hat{p}_{m}]=i\hbar\delta_{nm}
+[\hat{x}^{i},\hat{x}^{j}]=i\hbar\Theta^{ij}.
+[\lambda_{1},\lambda_{2},\ldots,\lambda_{f}]
+[\xi,[\eta,\zeta]]+[\eta,[\zeta,\xi]]+[\zeta,[\xi,\eta]]=0.
+[dG]\propto\Pi_{x,\mu,a}dG_{\mu}^{a}(x)
+[q_{0},...,q_{3}]^{2}=S,
+[q_{A},H_{Bo}]=ik\delta_{AB}.
+[x,[y,y^{\prime}]]=[[x,y],y^{\prime}]-[[x,y^{\prime}],y]
+[x^{\mu},x^{\nu}]=i\theta^{\mu\nu}(x),
+\Delta x^{\mu}=
+\Delta x^{i}(t)=\dot{x}^{i}(t_{0})\Delta t,
+\Delta x_{1}\Delta p_{1}\geq\frac{\hbar}{2}
+\Delta(\varphi)=\varphi+\tilde{\varphi}
+\Delta=AU_{G}(\eta)+BU_{D}(\eta)+\frac{2\kappa^{2}}{3l}\chi,
+\Delta\psi_{n_{m}n_{e}}=E_{n_{m}n_{e}}\psi_{n_{m}n_{e}},
+\Delta\varphi=2R^{-2}e^{\varphi}
+\Delta_{0}+\frac{a}{2}\beta^{2}+\beta=1,
+\Delta_{F}(y)=:\int d^{4}k\tilde{\Delta}_{F}(k)e^{ik\cdot y}.
+\Delta_{Sl(d)}=\frac{1}{4}
+\Delta_{\Xi}\equiv(\nabla_{\Xi})^{2}=\partial+2pD\Xi+\Xi D
+\Delta_{\lambda}(x)=\sum_{i=1}^{c}\frac{e^{r_{i}x}-1}{e^{x}-1}
+\Gamma[\phi]=W[J]-\int d^{4}xJ(x)\cdot\phi(x),
+\Gamma^{(1)}=\Gamma_{1}^{(1)}+\Gamma_{2}^{(1)}
+\Gamma_{\mu x,\nu y}^{(2)}\Delta\phi^{\nu}(y)=0,
+\Gamma_{i\alpha}^{j}+2(T_{a})_{i}^{j}W_{\alpha}^{a}
+\Lambda(\xi)=\beta^{-1}\xi(\beta).
+\Lambda=-1080(4\pi)^{2}\kappa.
+\Lambda_{ij}+\Lambda_{jk}+\Lambda_{ki}=constant=c
+\Lambda_{l}^{ext}=[B_{F}(x)+B_{G}(x)]e_{l}(x)e_{l}\prime(x).
+\Lambda_{p}:=\lambda e_{p,1}+\sum_{i=1}^{p-1}e_{i,i+1}.
+\Omega(g\phi^{4})=\sum_{m=0}^{\infty}g^{m}\Omega_{m}\phi^{4m},
+\Omega(k)=2(2\pi)^{3}m\sqrt{1+r^{2}}.
+\Omega(x+y)=\Omega(x)\Omega(y)(-1)^{(x,y)},
+\Omega=c^{\alpha}T_{\alpha}+\ldots,
+\Omega\mu+{}^{t}\mu\Omega=0.
+\Omega^{T}=(1,TU,iT,iU,iSTU,iS,-SU,-ST),
+\Omega_{+}^{+2i}=\Omega_{-}^{-2i}=0,
+\Omega_{,wy}\Omega_{,xz}-\Omega_{,wz}\Omega_{,xy}=1
+\Omega_{i}=p_{i}+\frac{B}{2}\epsilon_{ij}x_{j}\approx0
+\Omega|A_{+}\rangle=(-1)^{h_{+}+1}|A_{+}\rangle.
+\Phi(x(\tau))=e^{y(\tau)\cdot\partial}\Phi(x_{0})
+\Phi(z)=\sum_{i=1,...,N}\frac{\Phi_{i}}{z-P_{i}}dz
+\Phi=\int Fd^{2}x=4\pi n,
+\Phi=\sum_{k=0}^{\infty}\phi_{k}
+\Phi[Z(\sigma+\theta)]=\Phi[Z(\sigma)],
+\Phi\equiv-Bl^{2}=-\frac{2\pi}{g}N\quad,\quad N=0,1,2,\cdots.
+\Phi_{2}=p_{0}-\partial^{k}\pi_{k}\approx0
+\Phi_{m}(r)=\sum_{p=1}^{N-1}v_{m}^{(p)}\varphi^{(p)}(r),
+\Pi=\prod_{j=1}^{l}\prod_{m=1}^{k}(z_{j}-u_{m})^{c_{j}}.
+\Pi_{\alpha\beta}=0,\qquad P_{a}=0,
+\Psi(\omega^{-1}A)\Psi(A)=1-\omega^{-1/2}A
+\Psi(x_{1},x_{2})=T\psi(x_{1})\phi(x_{2})
+\Psi=-\frac{\kappa^{2}}{6}(2+3w)\rho\zeta
+\Psi=Tr(F\chi)+Tr(R\delta R)+\eta^{(\Psi)}Tr(FF)
+\Psi=\chi(x-tV,x_{a})\Phi_{0}(x,Y_{a})\xi(x,x_{a})
+\Psi_{n-1}\rightarrow\Psi_{n}=\Psi_{n-1}-R^{(n)}.
+\Psi_{q}(x)=\tilde{\Psi}_{q}(x)F(-a(x))
+\Sigma_{1}=C^{A}T_{A}+\ldots,\quad\Delta=\Omega+\ldots,
+\Sigma_{\mu\nu}(p,M)=-\epsilon_{\mu\nu\lambda}p_{\lambda}
+\Sigma_{ch}\Delta_{ch}=0.
+\Sigma_{i}^{\prime}\sim1/(rR_{i}^{\prime})\quad.
+\Theta_{i}(g)=<\omega|D^{-1}(g)|v_{i}>.
+\Xi=\sum_{k+1}^{p}X_{i}
+\alpha(\Lambda)<{\frac{103275\pi}{896}}\simeq3.62\times10^{2}.
+\alpha+2\beta+\gamma=2
+\alpha:(L_{+},L_{-})\rightarrow L=L_{+}L_{-}^{-1}.
+\alpha=\alpha_{+}u_{+-}+\alpha_{+}^{*}u_{++}
+\alpha=\frac{F_{L}^{^{\prime}}}{F_{L}}L,\qquad T=-(D+2\beta)L
+\alpha=\sqrt{\frac{1+v}{1-v}}.
+\alpha=\varphi=\beta=\psi=\gamma=\delta^{-1}=1/2,
+\alpha\equiv z-\theta(t,r^{1},r^{2},\cdots,r^{d}),
+\alpha^{\prime}W=s_{1}\vec{e}_{1}+s_{2}\vec{e}_{2},
+\alpha_{+-}+\frac{dV(\alpha)}{d\alpha}=0,
+\alpha_{0}=\frac{1}{n}\sum_{k=1}^{n}f(x_{k})t_{0}(x_{k}),
+\alpha_{3}^{-2}+\alpha_{2}^{-2}=3c_{-2,1}
+\alpha_{W_{B}}:W_{B}\to W_{B}
+\alpha_{i}\cdot\alpha_{j}^{*}=\delta_{ij},
+\alpha_{n}=-(E^{t})^{-1}E\tilde{\alpha}_{-n},
+\alpha_{n}\equiv a\sqrt{s^{2}+\omega_{n}^{2}}.
+\bar{A}_{\mu}\equiv A_{\mu}+\sum_{n=1}^{\infty}B_{\mu}^{(n)}.
+\bar{A}_{\omega}\equiv A_{\omega}(\sigma_{c}=+\infty)=0,
+\bar{D}^{2}D^{2}\phi=-16\partial^{2}\phi
+\bar{H}\approx\sqrt{\frac{8\pi\bar{V}}{3M_{\mathrm{Pl}}^{2}}}
+\bar{\eta}{}^{A}=-\dot{\bar{\pi}}{}^{A}
+\bar{\psi}_{i}^{\alpha}=C^{\alpha\beta}u_{ij}\psi_{\beta}^{j},
+\bar{\rho}=\frac{a\rho+b}{c\rho+d},\qquad\bar{\tau}=\tau
+\bar{h}^{4}=\bar{h}^{6}=\bar{h}^{8}=\ldots=0
+\bar{u}^{\prime\prime}+{\frac{1}{2}}\bar{T}\bar{u}=0.
+\beta(\epsilon)=\mathrm{d}\epsilon/\mathrm{d}t.
+\beta(g)=M\frac{\partial}{\partial M}\tilde{g}|_{g,\Lambda}
+\beta=[\frac{R_{SW}}{2(R-R_{SW}}]^{\frac{1}{2}}
+\beta=\frac{4\pi}{\Delta_{h}^{\prime}}e^{-\delta_{h}}.
+\beta^{(1)}=0,\qquad\mu^{(1)}=\frac{-1}{2(4\pi)^{2}}.
+\beta^{(2)}=\frac{-6}{(4\pi)^{2}},
+\beta^{(3)}-4\gamma^{(2)}=-\frac{6}{(4\pi)^{4}}
+\beta_{\lambda l}^{2}=T_{\nu}^{AB}(\eta,\omega a).
+\beta_{\lambda}=\mu{\frac{\partial\lambda}{\partial\mu}}
+\beta_{o}=\sum_{e\neq0}\beta_{e}U_{-e,o}.
+\chi=\frac{\beta^{2}\Lambda}{6\pi^{2}}.
+\chi^{\prime A}(t)=N^{1/2}R^{-3/2}\chi^{A}(t),
+\chi_{\mathrm{PH}}=\eta.
+\ddot{q}+\frac{\partial}{\partial q}V(q)=0.
+\delta A_{\mu\alpha\beta}=\partial_{\mu}\lambda_{\alpha\beta},
+\delta A_{i}=P_{i}\alpha(P_{i})
+\delta H^{-}=[H^{-},\epsilon^{s,0}]
+\delta N_{R,L}\sim\alpha^{\prime}M\omega.
+\delta P^{\prime\prime}-3c\delta P^{\prime}-\alpha\delta P=0,
+\delta S=\omega_{ab}(M^{ab}(\tau_{2})-M^{ab}(\tau_{1}))
+\delta T^{*bc}=\partial_{a}T^{*[ab]c}.
+\delta V_{h}=V_{\delta\psi(h)}
+\delta Y^{m}=\xi^{m},\qquad\delta\Pi^{mn}=Y^{[m}\xi^{n]}.
+\delta Z^{r}=\epsilon_{s}^{r}Z^{s}-\epsilon_{s}^{0}Z^{r}Z^{s}
+\delta a=-\frac1{i\hbar}[\omega_{ij}y^{i}dx^{j},a],
+\delta g=gi\lambda-i\bar{\lambda}g
+\delta x_{(1)}^{\mu}=\bar{n}_{i}^{\mu}\Phi_{(1)}^{i}
+\delta(AB)=\delta AB+(-1)^{A}A\delta B.
+\delta(\partial\cdot A)={\frac{1}{t^{2}-1}}[A_{+},A_{-}].
+\delta(\xi^{(1)})^{k}=(\tilde{\nu}^{(1)})^{k}\eta,
+\delta:=(a+b\lambda)\frac{d}{d\lambda},
+\delta\partial_{\mu}\phi(x)=\partial_{\mu}\delta\phi(x).
+\delta\phi^{M}(\hat{P})=i[\epsilon,\phi^{M}(\hat{P})].
+\delta\rho_{\chi}=\delta p_{\chi}=v_{\chi}=0.
+\delta^{ab}\partial_{a}\partial_{b}e^{2\Phi}=0.
+\delta_{3}A_{\mu}=[D_{\mu},[A_{\nu},[A_{\rho},L^{\nu\rho}]]].
+\delta_{3}\Psi^{\rho r}=[\delta_{2},\delta_{1}]\Psi^{\rho r}
+\delta_{R}\tilde{\lambda}=-\partial^{i}\lambda_{i}+M\lambda,
+\delta_{\Lambda}^{0}A=Q\Lambda+m(A,\Lambda)-m(\Lambda,A),
+\delta_{\alpha}x^{a}=-\alpha\epsilon^{ab}x^{b}.
+\delta_{\mu}E^{\mu}[\xi|s]=0,
+\delta_{i}=\partial_{i}+w_{i}\partial_{4}+n_{i}\partial_{5}.
+\dot{H}=\pm\sqrt{{\frac{2}{\alpha}}F(S,H)},
+\dot{Q}_{i}=\varepsilon_{ij}\frac{E_{j}}{B_{c}},
+\dot{V}=\frac{1}{2}(\Lambda V+V\Lambda),
+\dot{\rho}=-3H(p+\rho),
+\dot{\tilde{F}}_{2}(0)=\frac{c_{1}}{2}\dot{\psi}_{2}(0)B,
+\dot{r}^{2}-\frac{E^{2}}{r^{2}}G+\frac{G}{F}p_{\chi}^{2}=0
+\epsilon(C^{\alpha})=\epsilon_{\alpha}+1,
+\epsilon(\alpha,\beta)=\epsilon(-\beta,-\alpha)
+\epsilon\equiv{\frac{E}{M+m}}={\frac{E}{2m_{0}}}.
+\epsilon\to\epsilon(x,y,t)
+\epsilon^{MNPQR}\partial_{N}H_{PQR}=0.
+\epsilon^{\alpha\beta}\epsilon_{\gamma\delta}=
+\epsilon_{\theta}=\frac1{s(\theta)}\epsilon_{z}
+\equiv\sum_{l=-2}^{l=+2}v_{i,i+l}C_{i+l}(x)
+\eta(\epsilon,\kappa,x)=X(\kappa,x)\epsilon X(\kappa,x)^{-1}
+\eta=-\theta_{2}{\frac{\tau_{l-1}}{\tau_{l}}}
+\eta\sim h\frac{r^{2}\omega}{c}.
+\frac12Tr(m_{i}m_{j})=m_{i}^{a}m_{j}^{a}=\delta_{ij}.
+\frac1{H^{2}\eta^{2}}(-d\eta^{2}+dx^{2})
+\frac{-\pi}{a}<k_{\mu}\leq\frac{\pi}{a}
+\frac{1}{(\kappa_{4})^{2}}=\frac{2}{k\kappa_{5}^{2}}.
+\frac{1}{(|\mathbf{k}|^{2}-\lambda k_{0}^{2}-i\varepsilon)}
+\frac{1}{2}\Gamma^{-}\Gamma^{+}\Theta=\Theta
+\frac{1}{2}\sum_{i=1}^{N}q_{i}^{2}=\frac{1}{\omega}T_{-},
+\frac{1}{2}u_{b}^{2}b_{\mathrm{ext}}=k+\frac{1}{2}=L,
+\frac{1}{3}\Delta_{p}+\frac{c}{9}+\frac{2}{3}
+\frac{2}{\beta}a_{2k,2k-1}h_{2k-1}=g_{3}r_{k}
+\frac{E^{2}-m^{2}}{m\omega}+(1\mp1)(2k_{\vartheta}s-1)=4n
+\frac{F^{3}\psi\psi X^{l}}{r^{8+l}}
+\frac{P(x,y,z)}{(x-y)^{m}(y-z)^{\ell}(x-z)^{k}},\quad
+\frac{\delta\Gamma}{\delta\sigma}=0,
+\frac{\dot{a}(\tau,y)}{n(\tau,y)}\equiv\lambda(\tau),
+\frac{\nu(\lambda_{0}+g_{0})}{(g_{0}-\lambda_{0})}
+\frac{\partial W}{\partial\phi_{j}}=0.
+\frac{\partial u}{\partial a_{D}}\neq0
+\frac{\partial\Phi}{\partial J_{x}}=0
+\frac{\partial\rho}{\partial L}
+\frac{\prod_{j=1}^{K}S_{j}!}{\prod_{I=1}^{P}N_{I}!}
+\frac{\theta+\theta_{B}}{2}-\frac{i\pi gn}{4(1-g)}
+\frac{a_{1}a_{2}}{a_{3}a_{4}}=\frac{l}{k}=\frac{N-k}{k},
+\frac{dS}{d\lambda}=-L_{u(\lambda)}S,
+\frac{d\beta}{d\lambda}+\frac{D}{2}=-C\beta^{2}
+\frac{d\beta}{ds}+2[\alpha,\beta]=0.
+\frac{d\tau}{d\omega}=\rho e^{-\omega}.
+\frac{d^{2}x^{\mu}}{d\tau^{2}}=-kx^{\mu},
+\frac{d^{2}}{dt^{2}}\Phi=-\sigma\mathrm{e}^{\Phi}.
+\frac{dn_{i}}{d\mu_{i}}=-2\frac{Nq_{i}}{L^{2}}\mu_{i}.
+\frac{dv^{2}}{dt}=f_{1}^{2}\frac{dv^{1}}{dt}+f_{t}^{2}
+\frac{dx^{\mu}}{ds}=\pm\frac{p^{\mu}}p,
+\frac{d}{ds}\langle\Psi|\Psi\rangle=0.
+\frac{d}{dt}(\sum_{n}P_{n}z_{n})=1-\mu.
+\frac{d}{dt}Q_{L}=\frac{d}{dt}\int dxJ_{L}^{0}(x)=0.
+\frac{d}{dt}\sum_{n}z_{n}P_{nz}=
+\frac{g_{s}^{2}m_{pl}}{H_{0}v_{6}^{1/2}}\leq10^{-5},
+\frac{l}{e}=-\frac{1}{\kappa}\mp\frac{1}{2m}=\frac{\mu}{Q}.
+\frac{r^{2}}{l^{2}}-r_{0}^{2}=x-2\psi_{0}/3+(s+\psi_{0})>0
+\frac{|c_{1}|}{c_{2}}\geq\frac{8}{3}
+\gamma a_{k-1}^{6}+\delta a_{k}^{6}+db_{k-1}^{5}=0.
+\gamma(\Gamma)<\frac{1}{d}.
+\gamma\equiv\frac{5\alpha^{\prime}H^{2}\hbar}{4c^{3}}
+\gamma^{3}=\frac{\sigma_{_{i}}x_{_{i}}}{r}.
+\gamma^{\mu}\partial_{\mu}\psi i=m\psi
+\gamma^{\mu}i\partial_{\mu}\psi_{m}=m\psi_{m}.
+\gamma^{\mu}k_{\mu}=S_{F}^{-1}(k+p)-S_{F}^{-1}(p)
+\gamma_{0}=q\equiv e^{2\pi i/(p+1)}=(-1)^{2/(p+1)}.
+\gamma_{2}=\lambda_{1}+\lambda_{2}-\Delta\mu
+\gamma_{5}D+D\gamma_{5}=aD\gamma_{5}D
+\gamma_{5}\Gamma_{5}\gamma_{5}D+D\Gamma_{5}=0
+\gamma_{R}=-\gamma_{\Omega}\gamma_{R}^{T}\gamma_{\Omega}^{-1}.
+\hat{B}(a,i,m)f_{M}=B(M,a,i,m)f_{M}
+\hat{G}_{\mu\nu}\hat{G}_{\nu\mu}=2kn(n+2k).
+\hat{H}_{e}\phi(q)=i\hbar\frac{\partial}{\partial t}\phi(q),
+\hat{Q}(\tau)=\hat{U}^{-1}(\tau)\hat{Q}\hat{U}(\tau)
+\hat{R}_{12}^{2}-\lambda\hat{R}_{12}-1=0,
+\hat{S}=1+e^{i\frac{\pi}{4}}\sqrt{k}\hat{f},
+\hat{S}_{n}=\hat{S}_{n-1}+\Delta\hat{S}_{n-1}
+\hat{\Phi}_{1,2}^{(2)}\Psi(x)=0,
+\hat{\Psi}(0,z)=\frac{\sqrt{k/{\mathcal{N}}}}{[g(z)]^{3/2}}
+\hat{\beta}^{-1}\hat{\Pi}_{r}\hat{\Pi}_{r}=2
+\hat{\lambda}(u)\psi(u,k)=\lambda\psi(u,k)
+\hat{\nabla}_{m}\epsilon=0.
+\hat{b}^{\pm}(t)=\hat{b}^{\pm}e^{\pm\gamma t}.
+\hat{p}^{i}[E,\rho]\Psi=(\rho(b)-\rho(a))\Psi
+\in^{a_{1}\cdots a_{d}}J^{\mu_{1}\cdots\mu_{D-d}}(\frac\phi x
+\int dzdz^{*}(1-zz^{*})^{4k-2}f^{*}(z)f(z)
+\int\frac{d\omega}{2\pi}\rightarrow\frac{1}{\beta}\sum_{n}
+\int_{-\infty}^{\infty}(\phi^{\prime})dx=2n\eta.
+\int_{S_{(8-p)}}*F_{(p+2)}=2\kappa_{(10)}^{2}\mu_{(p)}
+\kappa=1,\qquad\psi(x,0)={\frac{1}{2}}\mathrm{sech}x
+\kappa_{\xi}=\frac{1}{\lambda}\sum_{p\in\xi^{*}}\tau_{x}(p)
+\lambda(R,\Pi)=R(\sum_{s=1}^{N}|\Pi^{s}|^{2}+R^{2})^{-1/2}.
+\lambda=\frac{4\pi}{\hbar\tilde{\beta}^{2}}-1
+\lambda=\frac{k-1}{2(k+1)-D(k-1)}.
+\lambda\eta^{4}>\lambda_{\xi}\eta_{\xi}^{4}.
+\lambda\sim R^{4}/(\alpha^{\prime})^{2}=1/\alpha^{2}.
+\lambda^{2}(\hat{u}_{\mathrm{n}})=\lambda_{\mathrm{n}}^{2}.
+\lambda^{2}=k^{2}+2k\quad\mathrm{for}\quad k=2,3,4\cdots,
+\lambda_{1}=\lambda_{m+1}+\mu_{1}+\cdots\mu_{m}.
+\lambda_{I}^{(L)}={\frac{S_{I}^{L}}{S_{I=0}^{L}}}
+\lambda_{\pm}=\langle e_{\pm},Pe_{\pm}\rangle.
+\lambda_{i}=\frac{1}{2}(Y\pm\sqrt{Y^{2}+4\mu X})+O(m),
+\lambda_{m}^{(n-p-1)}=\lambda_{m}^{(p)}
+\langle E\rangle=\nu_{0}{\epsilon}^{(10)}
+\langle F(\Sigma^{*})\rangle=(e^{-2\beta})^{A}+\cdots,
+\langle T_{zz}\rangle=-3\times\frac{\pi^{2}}{1440a^{4}}.
+\langle f_{M}(\Sigma)|f_{\bar{M}}(\Sigma)\rangle
+\langle l^{n}\rangle_{V}=\infty
+\langle0|T(z)T(w)|0\rangle=\frac{c/2}{(z-w)^{4}}
+\langle\psi,c\phi\rangle=N\langle a\psi,\phi\rangle
+\langle\sigma_{i}\sigma_{j}\rangle=\frac{1}{i+j+1}u^{i+j+1}
+\mathbf{J}=\mathbf{L}-\kappa\hat{\mathbf{r}}
+\mathbf{U}=\sum_{p=0}^{r}\mathbf{U}_{p,r-p},
+\mathcal{A}\subset\mathcal{M}\subset\mathcal{B}
+\mathcal{C}=\frac{b}{\tilde{r}^{2}}H^{-1/2}
+\mathrm{Tr}((\partial_{i}\phi+[A_{i},\phi])[T^{a},\phi])=0
+\mathrm{det}(i\partial_{+}-A_{+})=e^{S[g]}\quad,
+\mathrm{dim}(X)+\mathrm{dim}(Y)=\mathrm{dim}(M).
+\mathrm{{Vol}}_{N}=\frac{(A-4\pi N)^{N}}{N!}.
+\mu^{a}q^{b}\nabla_{b}l_{a}-\mu^{a}l^{b}\nabla_{b}q_{a}=0.
+\mu_{RSA}=\mu\ell_{\pm A}\epsilon_{RS},
+\mu_{p}^{2}=2\kappa^{2}T_{p}^{2}e^{2\Phi_{0}},
+\nabla\Gamma_{m}=\Delta\cdot\Gamma_{m}=\Delta+O(\hbar\Delta).
+\nabla^{(1)}-\tilde{\nabla}^{(1)}=\Delta\Gamma
+\nabla^{2}B_{0}+({\frac{\gamma}{2\sigma}})^{2}B_{0}=0.
+\nabla^{2}h_{i}^{j}(k)=-k^{2}h_{i}^{j}(k)
+\nabla_{X}=\nabla_{X}^{0}+A_{X}
+\nabla_{\mu}\epsilon=
+\nu^{+}(m,n^{+},d)=\nu^{-}(m,n^{+},d).
+\omega([u,v],w)+\omega([v,w],u)+\omega([w,u],v)=0.
+\omega(k)\to ck\qquad\mathrm{as}\qquad k\to\infty.
+\omega({\chi_{o}})={\frac{d-19}{6}}{\chi_{o}}+2.
+\omega=3-f-\frac{3}{2}b+\frac{1}{2}n,
+\omega=\frac{\sqrt{2}K(k)}{\sqrt{1+\sqrt{1-4H^{2}E^{2}}}},
+\omega^{2}(t)\equiv-\frac{{\ddot{a}}(t)}{a(t)}.
+\omega^{2}-k^{2}=-\Omega^{2},
+\omega_{0}(z_{k})=\beta^{2}(z_{k}-z_{0k})^{\alpha_{0k}},
+\omega_{3}\equiv m\epsilon_{ij}\partial^{i}A^{j}\approx0,
+\omega_{\mu mn}\rightarrow\omega_{\mu mn}
+\omega_{k}=\omega_{0},
+\overline{P}^{\iota}=i\partial^{1}\overline{C}.
+\overline{{(X*Y)^{t}}}=\overline{{Y^{t}}}*\overline{{X^{t}}}.
+\overline{{W_{ABC}}}=W_{\dot{A}\dot{B}\dot{C}}
+\overline{{\eta_{2}(\zeta)}}={\eta_{3}(\overline{{\zeta}})}
+\partial/\partial x^{1},\ldots,\partial/\partial x^{n}
+\partial^{0}\phi^{^{\prime}}=-A^{^{\prime}0},
+\partial^{\mu}A_{a\mu}(x)+\xi\theta_{a}(x)\approx0,
+\partial^{a}F_{ab}=0.\qquad
+\partial_{+}P+\partial_{-}Q=0
+\partial_{+}\partial_{-}X^{\mu}=0
+\partial_{0}A_{0}=0,
+\partial_{1}A_{\alpha}=\partial_{1}\Psi=0,
+\partial_{M}(\sqrt{-g}e^{\beta\phi}G^{MM_{1}...M_{d}})=0
+\partial_{M}\partial^{M}\phi-V^{\prime}(\phi)=0,
+\partial_{X}W^{CP^{N}}(X)=X^{N+1}=0.
+\partial_{\alpha}(\sqrt{-G}T^{\alpha\nu})=0,
+\partial_{\mathrm{a}}
+\partial_{\mp i}\gamma_{\pm}=0.
+\partial_{\mu}=\frac{\partial}{\partial\xi^{\mu}}
+\partial_{\mu}F^{\mu\nu}+m^{2}A^{\nu}=0
+\partial_{\mu}F^{\mu\nu}=0
+\partial_{\mu}F^{\mu\nu}=\Omega_{D-1}j^{\nu},
+\partial_{\mu}\delta\hat{\omega}^{\mu}=0,
+\partial_{\mu}\tilde{H}^{\mu\nu}=0,
+\partial_{\mu}^{l}t_{l}^{\mu}(x_{1},...x_{n})=0\quad,{}
+\partial_{\pm}^{2}w_{\pm}=-(T_{\pm\pm}^{\psi}-2t_{\pm})
+\partial_{\rho}T_{\rho\mu}=\partial_{\rho}T_{\rho\mu}^{I}=
+\partial_{\rho}\dot{Z}^{1}=\partial_{\sigma}\dot{Z}^{2},
+\partial_{\sigma}X^{\mu}\partial_{\tau}X^{\mu}=0,
+\partial_{\tau}X^{25}=0.
+\partial_{i}I_{\mathrm{Total,edge}}^{i}=-\sigma_{xy}E_{1}.
+\partial_{k}h=\frac{2n_{k}^{s}}{\epsilon}+b_{k}^{s}+\dots,
+\partial_{l}C_{ijk}\sim P(V_{ttM})^{2},
+\partial_{n}\phi_{1}=\partial_{n}\phi_{2}.
+\partial_{p}F^{pm}=J^{m},\quad\partial_{p}H^{pmn}=J^{mn},
+\partial_{t}\Gamma=-\frac{1}{2}\int_{0}^{\infty}\frac{{d}s}{s}
+\partial_{t}\gamma_{k}=6k^{-2}v_{4}l_{1,2}^{(FB)4}(0,0)e^{3},
+\partial_{t}\phi^{e}(x,t)+\partial_{t}\phi^{o}(x,t)
+\partial_{u}G(u+\pi,u^{\prime})=\partial_{u}G(u,u^{\prime})
+\partial_{x}Q_{ij}(x)=\partial_{t_{i}}\partial_{t_{j}}W(x),
+\partial_{y}W(y)|_{y=Y}=0
+\partial_{z}f_{BA}=e_{BA}^{-1},
+\phi(\vec{x},t)=exp[i(\vec{p}\cdot\vec{x}-Et)/\hbar]
+\phi(p,z)=z^{d/2}(AI_{\nu}(pz)+BK_{\nu}(pz))
+\phi(t,\xi)=\phi^{(0)}(t,\xi)+\phi^{(1)}(t,\xi).
+\phi(x)=-{\frac{\psi_{0}}{[t-ia]^{2}-x^{2}-y^{2}-[z-ia]^{2}}}.
+\phi(x)=\int_{G}e^{ixb}\hat{\phi}(b)db.
+\phi(x)\rightarrow\Omega(x,x-\varepsilon)\phi(x-\varepsilon)
+\phi(x,y)=\sum_{n}e^{2\pi iny/L_{y}}\phi_{n}(x).
+\phi(x\rightarrow\pm\infty)\rightarrow\phi_{\pm}
+\phi=\frac{1}{2}a\sigma^{3},
+\phi\rightarrow e^{2i\alpha}\phi,
+\phi^{0}:=p^{0}=0,\qquad\phi^{i}:=p^{i}-l^{i}=0.
+\phi^{\prime}=\frac{\partial U_{B}}{\partial\phi}.
+\phi_{0}(\tau\to0)=\phi_{\mathrm{l}}(\tau)+\ldots
+\phi_{0}(y)=B_{1}e^{\nu_{1}y}+B_{2}e^{\nu_{2}y},
+\phi_{0}=\frac1{2\pi}\int_{0}^{2\pi}\phi(x)dx
+\phi_{2}(z)=\frac{a_{0}+\cdots+a_{N}z^{N}}{(1+|z|^{2})^{N/2}}
+\phi_{\alpha\beta}(0)=N_{\alpha\beta}\pi\hbar
+\phi_{a}\phi_{a}=\phi_{1}^{2}+\phi_{2}^{2}+\phi_{3}^{2}=1.
+\phi_{c}=\frac{akb(k)}{\mu}sn[b(k)(\tau+\tau_{0})]
+\phi_{i}\phi_{j}^{+}-\phi_{j}^{+}\phi_{i}=\delta_{ij}.
+\phi_{j}(\xi_{i})=\xi_{j}+\alpha_{j}(\xi_{i}).
+\pi>q_{1}>q_{2}>\cdots>q_{r}>0.
+\pi^{mn}=(E^{-1})^{am}x_{a}{}^{n}-(E^{-1})^{an}x_{a}{}^{m}
+\pi_{\mathrm{ab}}\approx0.
+\pi_{i}^{2}=w^{2}(\mu_{i}),\quad i=1,\ldots,n+1,
+\prod_{i=0}^{r+4}y_{i}^{q_{i}^{a}}=1\qquad a=0,\ldots,r,
+\prod_{i=1}^{s-1}\frac{\partial}{\partial t_{i}},
+\psi(t_{2})=e^{2\pi i\alpha}\psi(t_{1}),
+\psi=-\kappa|\chi|^{2}(\rho_{\mathrm fix}^{\tau})^{-1}\phi.
+\psi_{\mathrm{in}}=\psi_{-}+\psi_{-s}+\psi_{+}
+\psi_{n^{-}}(x)=A_{n^{-}}\cdot\mathrm{sin}(k_{n^{-}}\cdot x)
+\psi_{n}=\phi_{n}+\sum_{k\neq n}C_{nk}(\theta)\phi_{k}.
+\quad\tilde{c}=0\quad\quad\tilde{d}=0.
+\rho(\lambda)=\sqrt{x^{\prime}{}^{2}(\lambda)}/c.
+\rho(\lambda,E)=\frac{1}{\sqrt{2(E-V(\lambda))}}
+\rho=\frac{7}{8}\times\frac{\pi^{2}}{240a^{4}}.
+\rho\equiv\dot{\sigma}^{2}e^{2\varphi+6\alpha}
+\rho\xi=\prod_{\alpha}(\eta-P_{\alpha}(\zeta)).
+\rho_{0}=\kappa/Z_{k}\sim\kappa(k/\Lambda)^{\eta}.
+\rho_{0}^{-1}\sim(10^{12}-10^{13})\mathrm{GeV}
+\rho_{1}\phi_{1}=\rho_{2}\phi_{2},
+\rho_{\pm}=\frac{\tilde{R}_{\pm}}{r}
+\rho_{tt}-\nabla^{2}\rho+\nabla^{2}|\Psi|^{2}=0,
+\sigma r^{2\alpha}=\mathrm{const}.
+\sigma(1)=x+y/2+7/2,\quad\omega(1)=2x+y+5.
+\sigma(k)=\sigma_{k}-\sigma_{k+1}
+\sigma[C]=n\sigma^{2}+\sigma\eta
+\sigma^{2}H_{\sigma\sigma}-\sigma H_{\sigma}-8\sigma^{2}H=0,
+\sigma^{\mu\nu}(C)-{\frac{A}{m^{2}}}P^{\mu\nu}(C)=0,
+\sigma^{\mu}D_{\mu}\psi=0
+\sigma_{4\Theta}^{l}={\frac{l(l-1)}{(l+2)(l+3)}}\sigma_{s}^{l}
+\sigma_{abs}^{S}=\frac{1}{4}\pi^{2}\omega^{4}R^{4}.
+\sigma_{k}P_{\ell}\sigma_{k}^{-1}=P_{\sigma_{k}(\ell)},
+\sigma_{k}^{Q}:=\sigma_{k}Q
+\sum_{\ell=1}^{3}\ell n_{\ell}=\frac{N}{2}+o(N).
+\sum_{\mu=1}^{m}F_{\mu}(v_{1},\cdots,v_{m-1})=0.
+\sum_{\mu}{}^{\prime}A_{\mu}\equiv A_{0}-\sum_{j=1}^{n}A_{j}.
+\sum_{b=1}^{3}\eta_{ab}.p_{i}^{b}=q_{i}^{a},
+\sum_{i=0}^{n}(-1)^{i}b_{i}=\sum_{i=0}^{n}(-1)^{i}m_{i}
+\sum_{i=1}^{I}\beta_{i}P(x_{i})=0
+\sum_{i=1}^{n+r}Q_{i}^{a}=0
+\sum_{i}q_{i}=\sum_{i}p_{i}=\sum_{i}p_{i}^{*}=0.
+\sum_{j=1}^{N-3}d_{j}-\sum_{i=1}^{N+1}w_{i}=0.
+\sum_{j=1}^{m}x_{j}dx_{j+m}+dx_{2m+1}
+\sum_{j=1}^{n+1}x_{j}\partial_{j}f_{n}=-nf_{n},
+\sum_{k=m+1}^{j}a_{k}-\sum_{k=1}^{m-1}a_{k}-a_{m}-2m+i-j=0
+\sum_{k\neq0}{\frac{<:p_{k}p_{-k}:>}{<:p_{0}^{2}:>}}
+\sum_{n=-\infty}^{\infty}[f_{1}(n)+(-1)^{n}f_{2}(n)].
+\sum_{n}f_{nn}(x,p)=\frac{1}{2\pi\hbar}=\frac{1}{h}.
+\sum_{r=1}^{3}{\frac{1}{\alpha_{r}}}A^{(r)}CA^{(r)T}=0,
+\tau(t)=<v_{\Lambda_{o}},\psi(t)gv_{\Lambda_{o}}>
+\tau(x)=\partial^{\mu}A_{\mu}^{\omega}(x)
+\tau\equiv{\frac{\theta}{2\pi}}+i{\frac{4\pi}{g^{2}}},
+\tau_{N}^{+}=\mathrm{det}_{ij}I_{i-j}(t_{1}^{+}),
+\tau_{P}P|_{p^{-1}(0)}=P|_{p^{-1}(0)}
+\theta(x,y,\tilde{x},\tilde{y},p,q)=h(x+\tilde{x},y,p,q)
+\theta=\frac{1}{4\pi}\frac{N}{\beta}=\frac{8}{\pi}\approx2.55
+\theta\rightarrow\theta U
+\theta^{'}=g^{-1}\theta g+g^{-1}d_{v}g
+\theta^{\pm}\rightarrow e^{\mp i\alpha}\theta^{\pm},\quad
+\theta^{\prime\alpha}=\theta^{\prime\alpha}(\theta).
+\theta^{a}(e_{b})=\delta_{b}^{a}
+\theta_{0}^{2}k_{0}^{2}-|\mathbf{k}|^{2}\approx0
+\theta_{1}>\theta_{2}>\ldots>\theta_{k\cdot n}
+\tilde{C}_{i}=\frac1{s}[C_{i}+C_{i+m/s}+C_{i+2m/s}+\dots]
+\tilde{E}\equiv-\bar{D}_{\mu}H_{\mu\nu}\bar{D}_{\nu}
+\tilde{E}_{\mu}[\eta|t]=\delta_{\mu}(t)\tilde{W}[\eta|t],
+\tilde{H}^{(n+1)}=-\frac{1}{n+1}\eta^{\alpha}G_{\alpha}^{(n)}
+\tilde{N}_{c}=N_{c}(|e\Phi|/2\pi).
+\tilde{R}_{ij}=\frac2{d-1}g_{ij}\Lambda.
+\tilde{\Gamma}(x)=\frac{(2\pi)^{4}}{(x^{2})^{2}}
+\tilde{\mu}=\langle0|\mu(\vec{y},t)|0\rangle
+\tilde{\phi}_{\infty}\sim e^{-\sqrt{\Omega^{2}+\mu^{2}}\rho}.
+\tilde{\varphi}_{-}\equiv\mu_{-}\gamma_{-}.
+\tilde{f}_{0}=A^{\frac{1}{2}}B^{\frac{n}{2}},
+\tilde{g}_{\mu\nu}=e^{\alpha\phi/M_{p}}(\zeta+b_{g})g_{\mu\nu}
+\tilde{g}_{\mu\nu}=e^{\phi}g_{\mu\nu}
+\tilde{h}=m(Re{\tilde{R}}^{-1})/P^{3}.
+\tilde{q}_{1}+\tilde{q}_{2}+\cdots+\tilde{q}_{r+1}=0.
+\tilde{t}_{n}=\frac{1}{n}\sum_{i}\frac{1}{\eta_{i}^{n}}
+\varepsilon(a,0)=Dp(a,0).
+\varepsilon=2ie^{-\varphi/2}\bar{\psi}\psi
+\varphi(n)=q^{n-1}G_{q}(-q\frac{d}{dq})S_{0}(n,q),
+\varphi=\partial_{i}\Pi^{i}=0.
+\varphi_{6}^{a}=\partial_{b}\Pi^{(U)ab}\approx0
+\vec{E}=0\qquad\vec{H}=\frac{1}{g}\frac{\vec{r}}{r^{3}}
+\vec{E}_{i}=\epsilon_{ijk}D_{j}[A](\vec{C}-\vec{A})_{k}.
+\vec{H}.\vec{\Phi}=\int d^{d}x\vec{H}(x).\vec{\Phi}(x)
+\vec{\alpha}_{3}+\vec{\alpha}_{8}-2\vec{\alpha}_{2}=0.
+\vec{j}_{el}^{\nu}=\partial_{\mu}\vec{F}^{\mu\nu}=0
+\vec{r}_{p}(\sigma+\pi,t+\pi)=\vec{r}_{p}(\sigma,t).
+\xi\frac{dW}{d\xi}|_{\chi={\overline{{\chi}}}=0}
+\xi_{-}=\beta_{2,2}C_{-}(+,+)z^{2}\frac{\partial}{\partial z}.
+\xi_{Robin}(\kappa)=\xi_{damped}(\kappa/k).
+\xi_{a}=-\tilde{u}_{a}^{\alpha}\partial/\partial z_{\alpha}
+\xi_{j}\rightarrow\xi_{j}^{\prime}=\phi_{j}(\xi_{i}),
+\xi_{q}:=\delta_{v}q^{i}(t)\frac{\partial}{\partial q^{i}},
+\xi_{w}=-r^{2}\partial_{w}(r^{-2}h_{(LL)}),
+\zeta(s)=\sum_{n=1}^{\infty}n^{-s}
+\zeta(s_{0})\rightarrow L^{2s_{0}}\zeta(s_{0})
+\zeta_{j}^{i}=g^{ia}\rho_{a}^{b}g_{bj}
+\zeta_{r}(s)=\zeta_{O_{\ell}}(s)-\zeta_{P_{\ell}}(s)
+^3R_{mn}=\frac{1}{2}Tr[J_{m}^{P}J_{n}^{P}+J_{m}^{Q}J_{n}^{Q}],
+^{\tau}b_{i}(0)\equiv\eta(\alpha_{0})_{i}-b_{\tilde{h}-i}(0),
+a(\tau/3)=6{\frac{\eta(3\tau)^{3}}{\eta}}+a(\tau).
+a(t)=a_{0}t^{p},\qquad p\in R^{+}
+a=1-\frac{1}{2c}-\sqrt{\frac{1-4c}{4c^{2}}}=\frac{1}{b}.
+a=\sqrt{|\mathcal{C}|+(t-t_{0})^{2}},
+a=\varepsilon\alpha^{2}.
+a^{-2}=\sum_{\alpha\beta}(M^{-1})_{\alpha\beta}
+a_{0}^{2}=\frac{1+\sqrt{1+\frac{c\Lambda}{2}}}{{\Lambda}},
+a_{\lambda}^{(1)}=e+2\theta\epsilon_{ij}\partial^{i}A^{j}
+a_{g,q}^{n}=\delta Q_{J}(\chi)\omega^{J}+\gamma c_{q}+de_{q}.
+a_{i+1}=\sum_{k=0}^{i}{-\frac{a_{k}s_{i+1-k}}{i+1}}
+a_{k}|0\rangle=0.
+a_{m}:=-(Y^{m-1})_{1j}X_{j},\quad m=1,2,\dots
+b(\tau)\rightarrow1/b(\tau)
+b=\frac{24e^{2a}t^{2}-\epsilon e^{-2a}}{12\alpha}.
+b\geq ar,\qquad a\geq2n,\qquad b\geq n(r+2)
+b^{(+}b^{-)}+b^{AY}b_{AY}=(W^{-1})^{0}
+b_{2}(z)=\sum_{k=-1}^{+\infty}(B_{2})_{n,n+k}z^{k}
+b_{\mu\nu}(\xi)={l_{B}}^{-2}\varepsilon_{\mu\nu}
+b_{cp=-1}(E)=b_{cp=+1}(E)\equiv{\frac{b(E)}{\sqrt{2}}}
+c(u,v)=c_{1}f^{'}(u)g^{'}(v)[f(u)+g(v)]^{-2/3},
+c\approx\frac{M_{5}^{3}}{k^{3}}=\frac{M_{p}^{2}}{k^{2}},
+c_{124}=c_{235}=c_{346}=c_{457}=c_{561}=c_{672}=c_{713}=1
+c_{2n}=-\frac{(2n-5)!!}{n!}\beta^{n}\gamma^{n-2}
+c_{2}(V^{1})+c_{2}(V^{2})-c_{2}(TX)+W=0.
+c_{2}(V_{1})+c_{2}(V_{2})+[W]=c_{2}(TZ),
+c_{\Delta}\sim\frac{\lambda^{\Delta/2}}{N}.
+c_{\Lambda}^{(1)}=q^{(\Lambda,\Lambda+2\rho)}
+c_{l}=\frac{\prod N_{i}!}{\prod(2s_{i})!!t_{ij}!}.
+c_{s}^{2}=\frac{\gamma}{8-3\gamma}.
+ch(f_{!}a)Td(X)=f_{*}(ch(a)Td(Y))
+changed
+d(X)={\Pi}_{\nu}d(F_{\nu})/|\Phi|^{2}.
+d(\Gamma)=3-V_{\phi^{4}}-\frac{1}{2}N_{\phi}-N_{A},
+d(x_{k},y_{k^{\prime}})=d_{e}(x_{1},y_{2}).
+dL_{2p-1}^{*}(\omega_{b}^{a})=c_{p},
+dP^{\mu}=P_{\sigma}^{\mu}d\tau.
+d\mu_{l}(g)=d\mu_{12}d\mu_{21}d\mu_{22}.
+d\tau^{2}=
+d_{2}=2p,\qquad d_{3}=3q+1,
+d_{L}\sim\frac{1}{H_{0}}(z+\frac{1-q_{0}}{2}z^{2}+o(z^{3}))
+d_{\chi(\lambda)}(H+\omega+\lambda d_{\chi}(i_{\chi}g))=0
+dn=\frac{1}{4\pi^{2}}\frac{|\beta_{k}|^{2}}{a^{3}}k^{2}dk.
+ds^{2}=-(1-\frac{2M(u)}r)du^{2}-2dudr+r^{2}d\Omega^{2}
+ds^{2}=-4dx^{+}dx^{-}-r^{2}(dx^{+})^{2}+dx_{i}dx_{i}
+ds^{2}=-d\tau^{2}+K^{2}(\tau)d\Omega_{3,k}
+ds^{2}=-dt^{2}+e^{kt}dx^{2}=-c(\eta)(d\eta^{2}-dx^{2}),
+ds^{2}=-dt^{2}+h_{ab}\omega^{a}\omega^{b},
+ds^{2}=-h(r)dt^{2}+r^{2}d\Sigma^{2}+h(r)^{-1}dr^{2}.
+ds^{2}=A^{2}(z,\theta)\eta_{MN}dx^{M}dx^{N},
+ds^{2}=\frac{1}{(1+|z|/L)^{2}}[dx_{4}^{2}+T^{2}(x)dz^{2}].
+ds^{2}=a^{2}(\eta)(d\eta^{2}-d\vec{x}^{2}).
+ds^{2}=dt^{2}+dr^{2}+r^{2}d\Omega^{2},
+ds^{2}=e^{-2k|\tau|}dx_{1+3}^{2}-d\tau^{2}
+ds^{2}=g(x)d\tau^{2}+g^{-1}(x)dx^{2},
+ds^{2}=k(d{\Phi}^{2}+e^{2{\Phi}}{d{\gamma}}{d{\bar{\gamma}}})
+ds^{2}\approx-d\tilde{U}dV+W^{4}R^{6}dq^{2}+R^{2}dx_{i}dx^{i}.
+ds_{(3)}^{2}=e^{2\mu}dR^{2}+e^{2\lambda}d{\Omega}_{2}^{2}
+ds_{2}^{2}=-\frac{Qdt^{+}dt^{-}}{(t^{+}-t^{-})^{2}}.
+ds_{5}^{2}=dx_{5}^{2}+e^{2kx_{5}}g_{\mu\nu}dx^{\mu}dx^{\nu}
+ds_{str}^{2}\rightarrow-dt^{2}+d\rho^{2}+(N_{L}-1)d^{2}\Omega
+dx^{i}dx^{j}=-dx^{j}dx^{i}
+dz_{2}=k\frac{\zeta}{z}^{k-1}d\zeta-\frac{\zeta^{k}}{z^{2}}dz,
+d{\hat{s}}^{2}={\hat{g}}_{MN}(x)dx^{M}dx^{N}
+e^{-2\phi}R+4e^{-2\phi}(\nabla\phi)^{2}-{\frac{1}{12}}H^{2}
+e^{-H_{1}t}=(1-\gamma_{1}^{2})f(\tau)+k
+e^{-L}dA_{1}^{*}dA_{1}dA_{2}^{*}dA_{2}dZ^{*}dZ
+e^{-\phi}C_{2}\qquad\rightarrow\qquad e^{-\phi}C_{2}-C_{0}F,
+e^{2\phi}=u^{-2}t^{-2},\qquad U(\phi)=4t^{-2},
+e^{A}=(e^{++},e^{--},e^{+q}),\qquad q=1,\ldots,(D-2)
+e^{W_{0}}={\frac{4}{(1+\eta\overline{{\eta}})^{2}}}.
+e^{{\tilde{K}}-K}[PN^{-1}]^{0}[\bar{P}\bar{N}^{-1}]^{0}.
+e_{2}:(x,y,\sigma,z)\to(ix,iy,-\sigma,z)
+e_{i}e_{j}=D_{ij}^{\alpha}e_{\alpha},
+f(D,k)=F(D)(-1)^{k}C_{\frac{D-3}{2}}^{k},
+f(\kappa,x)=[(1-\kappa\rho^{+})(1+\kappa\rho^{-})]^{-1/2}
+f(\sigma)=f_{0}\frac{1}{\sqrt{\pi}}+\sum_{r=1}^{\infty}f_{n}
+f(t)=\int{d\omega{\frac{f(\omega)}{\omega}}e^{-i\omega t}},
+f(x)=1+(-1)^{\delta}e^{iZ_{N}(x+i\eta)}
+f(x)=\frac{1}{\sqrt{x+1}}h(\epsilon_{n}x)
+f(x)=\frac{L^{2}}{x^{3}}+p\frac{x^{2p-1}}{C^{2p}},
+f(z)=\sum_{a=1}^{N}{\frac{c_{a}}{z-z_{a}}}
+f^{\prime\prime}=\mu f+\nu.
+f_{B}\equiv0,\qquad H\equiv\frac{\xi}{2\eta^{2}}
+f_{\kappa}(r)\equiv f(\kappa r).
+f_{\mathrm{eff}}^{(\frac{3}{2},3)}(\pm t_{0})\simeq-0.854.
+f_{\theta}(t)\equiv1+{\frac{(t-1)}{2}}(1-e^{2\theta}),
+f_{abc}^{1}+f_{acb}^{1}-f_{bca}^{1}-f_{cba}^{1}=0\quad.
+f_{ij}\equiv\partial_{i}a_{j}(y)-\partial_{j}a_{i}(y)
+f_{n}(k^{+})=c_{n}\theta(k^{+})+d_{n}\theta(-k^{+}),
+f_{n}=\varepsilon_{n}-\beta_{V}^{-1}s_{n}
+f_{tu}=f_{vw},\quad f_{tv}=-f_{uw},\quad f_{tw}=f_{uv}.
+f_{x}^{aij}=-2L^{\tilde{I}a}\partial_{x}L_{\tilde{I}}^{ij},
+g(\gamma_{1})\sigma=g_{0}\sigma g(\gamma_{1})
+g(x)=\frac{d^{k}}{dx^{k}}[\nu_{1}(x)-\nu_{2}(x)].
+g(z)=i\frac{\bar{Y}_{\nu}(z)}{\bar{J}_{\nu}(z)}f(z),
+g<4:\quad H^{g}(\sigma)\simeq H^{g}(s).
+g=\int d\vec{x}\epsilon_{0ij}\nabla_{i}A_{j}
+g^{55}=g^{\mu\nu}V_{\mu}V_{\nu}\equiv V^{2}
+g_{0}=\phi(g_{MS})
+g_{1}=a(1-th^{4}/3+...),g_{2}=4a^{2}(1-th^{4}+...)/5.
+g_{2}=4(a^{2}-b),\qquad g_{3}=4ab,
+g_{4}(A-B)\bar{H}^{2}+\bar{g}_{4}(A+B)H^{2}
+g_{\mathrm{YM}}^{2}=(2\pi)^{4}g\alpha^{3/2}V^{-4}
+g_{\mu\nu}=\eta_{\mu\nu}+h_{\mu\nu},
+g_{\sigma=1}=\frac{g_{\sigma=0}}{1-g_{\sigma=0}/2\pi}.
+g_{ab}(\sigma)=\delta_{ab}.
+g_{ab}=-{\frac{1}{2}}\mathrm{Tr}(E_{a}E_{b}).
+g_{eff}(n,N_{0})=g_{cr}+{\frac{\gamma}{N_{0}}}
+gh(\xi_{A}^{*})=-gh(\xi_{A})-1=-k_{A}-1
+h(t,x)=\frac{\chi(t,r)-1}{r^{2}},
+h=\alpha\chi+\beta\chi^{2},
+h={\frac{s\lambda}{1+2n+sN+|N|}},
+h^{i}\equiv f_{-}^{-i}+f_{+}^{+i}=0
+h^{out}\rightarrow h^{out}+\frac{1}{256\mu\varepsilon}.
+h_{AB\dot{A}\dot{B}}=(\bar{X})_{AB}(x)(X)_{\dot{A}\dot{B}}(x)
+h_{\mu\nu}(t,\phi,r)=e^{-i\omega t}e^{i\mu\phi}H_{\mu\nu}(r).
+h_{\mu\nu}dx^{\mu}dx^{\nu}=-dt^{2}+h_{ij}(x)dx^{i}dx^{j}.
+h_{cl}(q_{\pm})=-\frac{1}{2}=\langle0|H|0\rangle.
+h_{u\tilde{a}\tilde{b}}:=\bar{F}_{\tilde{a}\tilde{b}}.
+iD_{\pi\pi}^{-1}(q^{2})\simeq-N_{c}Z_{\pi}^{-1}(q^{2})
+i\Delta_{n}\ell+B_{n}-{\frac{2}{3}}\ell b_{n}
+i\gamma^{0}\gamma^{1}\gamma^{2}=s,\qquad s=\pm1.
+i\gamma^{\mu}\partial_{\mu}\hat{\psi}-m{\hat{\psi}}=0,
+i_{*}(W_{3}(N))\equiv Sq^{3}(PD(N))=0
+jH_{wedge}^{R}\neq H_{oppositewedge}^{R}
+j\equiv\sum^{\infty}lt_{l}P^{l-1},
+j^{\mu}=\delta^{3}(\vec{\phi})D^{\mu}(\frac\phi x).
+j^{\nu}(x)=e\overline{{\psi}}(x)\gamma^{\nu}\psi(x).
+j_{\mu}(x)=\int d^{d}y\Pi_{\mu\nu}(x-y)A^{\nu}(y)
+j_{\mu}=g_{m}\partial_{\nu}\tilde{h}_{\nu\mu},
+j_{\mu}[A]=\langle\bar{\psi}(x)\gamma_{\mu}\psi(x)\rangle_{A},
+j_{\mu}^{a}=\epsilon^{abc}n^{b}\partial_{\mu}n^{c}
+k+\frac{1}{k}=\sqrt{8}L-2.
+k^{0}=\frac{\kappa}{\sqrt{(\xi-1)[(2s-1)\xi+1]}},
+k^{2}\equiv g^{\mu\nu}k_{\mu}k_{\nu}=-\kappa^{2}.
+k_{0}=\pm\frac{q^{-l+1/4}}{\sqrt{2|w\prime|}(1-q)}.
+k_{2\mu}\rightarrow k_{2\mu}+y_{1}(k_{3\mu}-p_{23\mu})
+k_{\mu}^{(s)}k^{(s)\mu}=-\omega^{2},
+m=\frac{g}{e}.
+m\ddot{q}_{i}-B\epsilon_{ij}\dot{q}_{j}+kq_{i}=0
+m_{-21}^{T}=m_{-21},\qquad m_{+12}^{T}=m_{+12}.
+m_{\mathrm{T}}^{2}
+m_{\pi^{+}}=3\cdot(\frac{10}{3}m+90m)=280m=140Mev
+mu_{\mu}+qA_{\mu}=\partial_{\mu}\Phi
+n=6:\quad
+n_{1}(a)=\sqrt{1+(n_{1}^{2}-1)\frac{V_{0}}{V}}.
+n_{\pm}^{(0)M}\partial_{M}=\mp e^{A}\partial_{w}.
+p+\gamma\rightarrow p+e^{-}+e^{+},
+p\rightarrow-m\omega x\qquad x\rightarrow p/m\omega
+p^{0}-q^{0}\mp\omega\simeq\mp\frac{p\cdot k}{p^{0}}.
+p^{s}\approx0,\quad p^{i-1}\approx0,\quad p^{ij}\approx0.
+p_{12}p_{21}=-\frac{2B_{i}B_{i}}{2AB-3B_{i}B_{i}}
+p_{\mu}=e^{-1}(\dot{x}_{\mu}+im^{-1}\dot{\xi}_{*}\xi_{\mu}).
+p_{n}=-{\frac{2^{\frac{n}{2}}n}{2(n-1)}},
+q<{\frac{2N-\sqrt{N^{2}+3}}{6}}
+q=\sum_{i,j=1}^{r}k_{ij}^{-1}n_{j}h_{i}.
+q^{u}\to(w^{s},\bar{w}^{\bar{s}},n^{t},\bar{n}^{\bar{t}})
+q_{A}^{i}=\epsilon_{ijk}\bar{f}_{A}^{j}\bar{C}^{k}
+q_{I}\sim\int_{S^{7}}*dB^{(I)},\quad I=1,2.
+r=M+cx\quad\mathrm{with}\quad c=\sqrt{a^{2}-M^{2}},
+r^{l}(1+r^{2})^{{\frac{1-l}{2}}}\leq\sqrt{1+r^{2}},
+r_{\delta}(x)=\theta(x-\delta)\quad,
+r_{\pm}=M\pm\sqrt{M^{2}+\Sigma^{2}-P^{2}-Q^{2}-a^{2}}
+s+t+u=-\frac{8}{\alpha^{\prime}}
+s\omega^{g,2}+d\omega^{g+1,1}=0,
+s\omega_{a}=-\frac{1}{2}f_{abc}\omega_{b}\omega_{c}
+s^{2}+2=(2s+1)+\sum_{s^{\prime}=0}^{s-2}(2s^{\prime}+1).
+s_{0}s_{n-l}=-\sum_{m=1}^{n-l}s_{m}s_{n-l-m}
+s_{mn}:=\sigma_{(mn)},
+s_{n}(q^{+})=a_{n}\theta(q^{+})+b_{n}\theta(-q^{+}),
+sh_{1}+\lambda=\partial_{j}\rho^{j},
+t(1-t)G_{tt}+(1-2t)G_{t}-m^{2}R^{2}G=0
+t(\tau)\approx t_{-}+ct_{-}e^{-\frac{2\tau}{t_{-}}},
+t=\frac{2\alpha_{1}(0)}{1+\alpha_{1}^{2}(0)}
+t^{i}:M_{i}\rightarrow M_{i-1}^{\prime}.
+t_{1}t_{2}+t_{2}t_{1}=P(x_{1},x_{2})
+t_{f}\geq\frac{\gamma_{f}^{3}}{E_{0}}
+tr(\gamma_{\Omega k}^{-1}\gamma_{\Omega k}^{T})=\epsilon
+u=2\pi^{2}\frac{f_{PQ}^{2}}{\Delta}+m_{a}^{2}f_{PQ}^{2}\Delta.
+u=\partial_{x}f\partial_{y}-\partial_{y}f\partial_{x}
+u\frac{\mathrm{d}}{\mathrm{d}u}A^{\prime}(u)=-B^{\prime}(u).
+u_{A}=v_{A}/|v|,\qquad P_{AB}=u_{A}u_{B}^{*},\qquad G=1-2P,
+u_{i}u_{j}=-u_{j}u_{i}=\epsilon_{ijk}u_{k}^{*}
+v(x)=\sum_{m=-\infty}^{\infty}v^{k}e^{ikx}
+v(x)\sim-x^{1/3},|x|\to\infty.
+v=\frac{1}{2}\sum_{i,j=1}^{2g}q_{ij}\xi_{i}\xi_{j}
+v=\frac{1}{\beta P}+\sigma\delta(\beta,P),
+v_{p}=\frac{1}{p}\sum_{k=1}^{r}e_{k}^{2p}
+v_{s}=4Jsa_{0}(1+\lambda)^{\frac{1}{2}}
+w(i\rightarrow f)\simeq0.
+w(z)=|z|^{\nu-1}\mathrm{e}^{-2z}.
+w=\pm1+\frac{c}{r}+O(\frac{1}{r^{2}}),
+w_{m}^{0}=a_{m}^{+}e^{\kappa_{m}x}+a_{m}^{-}e^{-\kappa_{m}x},
+x-x_{0}=s^{-1}\int\Omega(\rho)d\rho,
+x={\overline{\rho}}{\overline{u}}.
+x^{9}\approx x^{9}+2\pi R^{9}.
+x^{A}\rightarrow\tilde{x}^{A}=x^{A}+\epsilon^{A},
+x^{i}*x^{j}-x^{j}*x^{i}=i\theta^{ij},
+x_{1}^{2}+\ldots+x_{d}^{2}-t_{1}^{2}-t_{2}^{2}=-R^{2}=-1.
+x_{\mu}^{\prime}=L_{\mu\nu}x_{\nu}^{\prime},
+y^{2}=(x-e_{1}(\tau))(x-e_{2}(\tau))(x-e_{3}(\tau)),
+y_{nm}(x_{1},x_{2})=e^{inx_{1}+imx_{2}}
+z(h)=\sum_{n=0}^{\infty}(-h)^{n}z_{n}
+z=\frac{2(\Lambda-k)}{\delta(\Lambda)}
+z=\frac{n_{1}+in_{2}}{1+n_{3}}=\frac{v_{2}}{v_{1}},
+z\sim\frac{(3\alpha^{2}-1)\pi}{\alpha^{2}+1}|W|W+f_{1}W^{2},
+z\to w(z)=\frac{az+b}{b^{*}z+a^{*}},
+z^{2},\quad xz,\quad yz,\quad x^{2},\quad xy,\quad y^{2}.
+z_{i}\rightarrow\frac{a_{i}z_{i}+b_{i}}{c_{i}z_{i}+d_{i}}
+{D_{M}\zeta_{\pm}-{\frac{1}{2L}}\gamma_{M}\zeta_{\pm}=0,}
+{E^{i}}_{a}(x)=-\partial{A^{i}}_{a}(x)/\partial t.
+{J_{0}^{I}}_{(1)}+{J_{0}^{I}}_{(2)}={J_{0}^{I}}_{(3)}
+{M_{Q}}^{R}=\sum_{a=1}^{N^{2}}t^{a}{(M^{a})_{Q}}^{R}.
+{[}J_{i},J_{\alpha}]=iC_{i\alpha}^{\beta}J_{\beta},
+{\Gamma^{m}}_{(\alpha\beta}(\Gamma_{mn}C)_{\gamma\delta)}=0,
+{\Omega\to{\frac{a\Omega+b}{c\Omega+d}},}
+{\bar{\Pi}}_{\Psi_{\alpha}}={\bar{Q}}_{\Psi_{\alpha}}=0
+{\frac{1}{6}}u(x)=2{\frac{\partial K(x,x)}{\partial x}}
+{\frac{1}{\theta(s)}}\geq{\frac{1}{\theta(0)}}+{\frac{s}{d}}.
+{\frac{V_{6}}{(2\pi)^{7}g_{s}^{2}\alpha^{4}}}\int\sqrt{-g}R.
+{\frac{\beta^{2}}{4\pi}}={\frac{1}{1+\delta/\pi}}
+{\frac{\partial I_{n}}{\partial M}}=-i\beta(n+1)I_{n+1}
+{\frac{d\theta}{dr}}
+{\frac{d^{2}x}{d\tau^{2}}}=V^{\prime}(x)
+{\frac{d}{dt}}dx^{i}=dx^{k}\partial_{x^{k}}V^{i}
+{\hat{K}}={\hat{S}}_{1}+{\hat{S}}_{2},
+{\hat{M}}^{(i)}\psi_{n}^{(i)}=E_{n}^{(i)}\psi_{n}^{(i)}
+{\hat{\eta}}={\hat{\eta}}_{ij}dk^{i}dk^{j},
+{\mathcal{S}}_{E}=-3\int{d^{4}xd^{4}\theta E}.
+{\mathcal{S}}_{E}=2i\int{d^{2}xd^{2}\theta ES}.
+{\mathrm{g}_{6}=\mathrm{g}_{2}^{-1/3}=e^{-\phi_{0}/3},}
+{\overline{f}}=-{\nabla U}({\overline{r}}),
+{\tilde{G}_{2}(T)}=G_{2}(T)-\frac{\pi}{ReT}.
+{\varphi}(\vec{x},t)={\phi}(t)+{\chi}(\vec{x},t)
+{\xi^{\mu}}_{,\mu}=\mp8\pi kt,
+{h^{-1}\psi(x)=\mathrm{e}^{-ieK}\mathrm{e}^{-ie\chi}\psi(x)}
+{l^{\prime}}_{s}^{2}R=\frac{1}{au(1+a^{2}u^{2})^{1/2}}.
+{x^{0}}^{2}{x^{1}}^{2}={x^{1}}^{2}{x^{0}}^{2},
+{z}^{a}=\partial\cdot A^{a}+\lambda^{a}
+{}F^{i}({\bar{g}}^{\mu\nu})={\bar{g}}^{0i}.
+|0\rangle=\prod_{n=1}^{L/2}|0\rangle_{n}
+|\psi\rangle=a|u\rangle+b|d\rangle
+|\rho_{i}|\geq\sqrt{-\lambda}.
+|m_{*}|\sim\frac{M_{*}^{2}}{M_{Pl}}\sim r_{c}^{-1}
+|{\psi}_{\mp}^{(j)}>=D^{(j)}|j,{\mp}\frac{1}{2}>.

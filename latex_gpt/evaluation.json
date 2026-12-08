@@ -1,0 +1,962 @@
+{
+  "validation": {
+    "0.0": {
+      "rendered": 92,
+      "eos": 100,
+      "exact": 0
+    },
+    "0.65": {
+      "rendered": 76,
+      "eos": 100,
+      "exact": 0
+    }
+  },
+  "temperature": 0.0,
+  "test": {
+    "rendered": 88,
+    "eos": 100,
+    "exact": 0,
+    "originals_rendered": 100
+  },
+  "targets": 53722,
+  "gpt_loss": 1.546724453734329,
+  "accuracy": 0.6071255723911991,
+  "bigram_loss": 2.4898301213961735,
+  "comparison": {
+    "\\frac{": {
+      "gpt": {
+        "\\": 0.2594,
+        "d": 0.17494,
+        "1": 0.12973,
+        "2": 0.05252,
+        "4": 0.01802
+      },
+      "bigram": {
+        "\\": 0.19059,
+        "2": 0.15352,
+        "1": 0.07297,
+        "i": 0.05699,
+        "-": 0.03669
+      }
+    },
+    "x^{": {
+      "gpt": {
+        "2": 0.2583,
+        "\\": 0.25397,
+        "i": 0.09411,
+        "-": 0.06461,
+        "a": 0.04134
+      },
+      "bigram": {
+        "\\": 0.19059,
+        "2": 0.15352,
+        "1": 0.07297,
+        "i": 0.05699,
+        "-": 0.03669
+      }
+    }
+  },
+  "renderer": "Matplotlib MathText 3.10.9",
+  "samples": [
+    {
+      "original": "K^{+}(\\theta)=K^{-}(-\\theta-\\eta)^{t}M",
+      "prefix": "K^{+}(\\theta)=K^{-}",
+      "seed": 42,
+      "raw": "K^{+}(\\theta)=K^{-}(\\theta)^{-}(\\theta)^{-1}(\\theta)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\gamma T=0,\\quad\\gamma U=V,\\quad\\gamma V=0.",
+      "prefix": "\\gamma T=0,\\quad\\gamm",
+      "seed": 43,
+      "raw": "\\gamma T=0,\\quad\\gamma=\\frac{1}{\\pi}\\sqrt{\\frac{1}{2}}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "m_{2}=\\lambda_{1}u^{2}+\\lambda_{2}uv+\\lambda_{3}v^{2},",
+      "prefix": "m_{2}=\\lambda_{1}u^{2}+\\lam",
+      "seed": 44,
+      "raw": "m_{2}=\\lambda_{1}u^{2}+\\lambda_{2}\\lambda_{2}^{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "p_{1},p_{2}\\to\\infty,\\qquad p_{2}/p_{1}=\\mathrm{finite}.",
+      "prefix": "p_{1},p_{2}\\to\\infty,\\qquad ",
+      "seed": 45,
+      "raw": "p_{1},p_{2}\\to\\infty,\\qquad t_{2}=\\frac{1}{2}\\pi t_{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "H^{OUT}(r^{*},t)\\sim H_{k}^{OUT}(r^{*})e^{-ikt},",
+      "prefix": "H^{OUT}(r^{*},t)\\sim H_{",
+      "seed": 46,
+      "raw": "H^{OUT}(r^{*},t)\\sim H_{A}(x)=\\frac{1}{\\pi}(x)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "[u,v]=w=w_{1}x+w_{2}x^{2}+\\cdots,",
+      "prefix": "[u,v]=w=w_{1}x+w",
+      "seed": 47,
+      "raw": "[u,v]=w=w_{1}x+w_{1}^{2}+\\frac{1}{2}\\pi i\\pi i\\pi i}",
+      "eos": true,
+      "error": "$[u,v]=w=w_{1}x+w_{1}^{2}+\\frac{1}{2}\\pi i\\pi i\\pi i}$\n^\nParseException: Expected end of text, found '$'  (at char 0), (line:1, col:1)",
+      "exact": false
+    },
+    {
+      "original": "|q(x,\\xi)|=|\\chi(x,\\xi)a(x,\\xi)^{-1}|\\geq C_{K}(1+|\\xi|)^{-m},",
+      "prefix": "|q(x,\\xi)|=|\\chi(x,\\xi)a(x,\\xi)",
+      "seed": 48,
+      "raw": "|q(x,\\xi)|=|\\chi(x,\\xi)a(x,\\xi),",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\varepsilon_{0}^{\\beta\\rightarrow0}=A+B+C",
+      "prefix": "\\varepsilon_{0}^{\\be",
+      "seed": 49,
+      "raw": "\\varepsilon_{0}^{\\beta}=\\frac{1}{\\beta}\\bar{\\beta}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "{\\frac{\\partial U(t)}{\\partial t}}=-iHU(t)=BU(t)",
+      "prefix": "{\\frac{\\partial U(t)}{\\p",
+      "seed": 50,
+      "raw": "{\\frac{\\partial U(t)}{\\partial x}}=\\partial A^{-1}\\partial A.",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "h(\\lambda)=\\rho\\Theta(\\lambda)H(\\lambda)",
+      "prefix": "h(\\lambda)=\\rho\\Thet",
+      "seed": 51,
+      "raw": "h(\\lambda)=\\rho\\Theta(\\tau)\\delta(\\theta)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "c_{1}\\Lambda^{\\prime}+c_{2}\\Lambda>0,",
+      "prefix": "c_{1}\\Lambda^{\\pri",
+      "seed": 52,
+      "raw": "c_{1}\\Lambda^{\\prime}=\\frac{1}{\\pi}\\pi i\\phi^{\\prime}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\Omega(t,r)=F(r)a^{-3}(t)+G(t),",
+      "prefix": "\\Omega(t,r)=F(r",
+      "seed": 53,
+      "raw": "\\Omega(t,r)=F(r)\\frac{1}{\\pi}(\\pi)\\simega(\\phi)",
+      "eos": true,
+      "error": "\\Omega(t,r)=F(r)\\frac{1}{\\pi}(\\pi)\\simega(\\phi)\n                                  ^\nParseFatalException: Unknown symbol: \\simega, found '\\'  (at char 34), (line:1, col:35)",
+      "exact": false
+    },
+    {
+      "original": "(D-2)^{2}(c_{n}^{\\pm})^{2}=D^{2}.",
+      "prefix": "(D-2)^{2}(c_{n}^",
+      "seed": 54,
+      "raw": "(D-2)^{2}(c_{n}^{2})=\\frac{1}{\\pi}(\\pi)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "F(\\lambda)Z_{1}^{d}+Z_{2}^{d/{k_{2}}}+\\cdots=0.",
+      "prefix": "F(\\lambda)Z_{1}^{d}+Z_{",
+      "seed": 55,
+      "raw": "F(\\lambda)Z_{1}^{d}+Z_{2}=\\frac{1}{2}(\\lambda).",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "I_{M}^{+}\\equiv1-D_{M}L.",
+      "prefix": "I_{M}^{+}\\eq",
+      "seed": 56,
+      "raw": "I_{M}^{+}\\equiv\\frac{1}{\\pi}\\frac{1}{\\pi}\\sqrt{\\sqrt{2}}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\dot{T}=+i[H,T]+\\lambda[Q,[T,Q]]",
+      "prefix": "\\dot{T}=+i[H,T]+",
+      "seed": 57,
+      "raw": "\\dot{T}=+i[H,T]+\\delta=\\delta d\\delta d\\delta a_{i},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "H=1+\\frac{Q_{p}}{r^{7-p}},",
+      "prefix": "H=1+\\frac{Q_{",
+      "seed": 58,
+      "raw": "H=1+\\frac{Q_{1}}{\\frac{1}{2}}\\sqrt{2\\frac{1}{2}}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "ds^{2}=-dt^{2}+e^{2gt}(dr^{2}+r^{2}d\\Omega^{2}).",
+      "prefix": "ds^{2}=-dt^{2}+e^{2gt}(d",
+      "seed": 59,
+      "raw": "ds^{2}=-dt^{2}+e^{2gt}(dx)dx^{2}dx^{2}dx^{2}dx^{2}dx^{2}dx^{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "(\\hat{\\alpha}_{i})_{\\mu\\nu}=\\alpha_{\\mu}^{i\\nu}.",
+      "prefix": "(\\hat{\\alpha}_{i})_{\\mu\\",
+      "seed": 60,
+      "raw": "(\\hat{\\alpha}_{i})_{\\mu\\nu}(\\alpha)=\\delta_{i}(\\beta)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "g_{s}^{(A)}=R_{11}^{3/2}",
+      "prefix": "g_{s}^{(A)}=",
+      "seed": 61,
+      "raw": "g_{s}^{(A)}=\\frac{1}{\\pi}\\sqrt{\\frac{1}{2}}\\frac{2}{\\pi}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\frac{dg^{2}(\\nu)}{d\\nu}+\\frac{4-n}{\\nu}g^{2}(\\nu)=0",
+      "prefix": "\\frac{dg^{2}(\\nu)}{d\\nu}+\\",
+      "seed": 62,
+      "raw": "\\frac{dg^{2}(\\nu)}{d\\nu}+\\delta^{2}=\\delta^{2},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "Z_{m}m^{2}(\\Lambda_{R})=m^{2}+g\\int^{\\Lambda}d^{4}pG(p^{2})",
+      "prefix": "Z_{m}m^{2}(\\Lambda_{R})=m^{2}",
+      "seed": 63,
+      "raw": "Z_{m}m^{2}(\\Lambda_{R})=m^{2}(\\frac{1}{2}\\frac{1}{2})",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\sqrt{\\frac{i+\\epsilon^{\\prime}}{2\\pi\\sigma^{2}}}",
+      "prefix": "\\sqrt{\\frac{i+\\epsilon^{",
+      "seed": 64,
+      "raw": "\\sqrt{\\frac{i+\\epsilon^{2}}}{\\frac{1}{2}}\\sqrt{2}",
+      "eos": true,
+      "error": "\\sqrt{\\frac{i+\\epsilon^{2}}}{\\frac{1}{2}}\\sqrt{2}\n           ^\nParseSyntaxException: Expected required_group, found '{'  (at char 11), (line:1, col:12)",
+      "exact": false
+    },
+    {
+      "original": "\\Sigma(0)=\\Sigma(\\pi R)=0,\\qquad\\Phi_{-}(0)=\\Phi_{-}(\\pi R)=0.",
+      "prefix": "\\Sigma(0)=\\Sigma(\\pi R)=0,\\qqua",
+      "seed": 65,
+      "raw": "\\Sigma(0)=\\Sigma(\\pi R)=0,\\qquad g(\\pi)=\\int g(\\rho g)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\mathbf{H}=\\mathbf{H}_{0}+\\int V(x)a^{*}(x)a(x)d^{3}x",
+      "prefix": "\\mathbf{H}=\\mathbf{H}_{0}+",
+      "seed": 66,
+      "raw": "\\mathbf{H}=\\mathbf{H}_{0}+\\frac{1}{\\mathrm{g}}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\nabla^{\\nu}F_{\\mu\\nu}+\\nabla^{a}F_{a\\mu}=0",
+      "prefix": "\\nabla^{\\nu}F_{\\mu\\nu",
+      "seed": 67,
+      "raw": "\\nabla^{\\nu}F_{\\mu\\nu}^{\\mu}=\\delta_{\\mu}^{\\nu},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\partial_{\\lambda}\\partial^{\\lambda}h_{\\mu\\nu}=0",
+      "prefix": "\\partial_{\\lambda}\\parti",
+      "seed": 68,
+      "raw": "\\partial_{\\lambda}\\partial_{\\mu}\\partial_{\\mu}\\partial_{\\mu}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "p_{\\nu}^{\\prime}T_{\\mu\\nu}^{P\\rightarrow VV}=0",
+      "prefix": "p_{\\nu}^{\\prime}T_{\\mu\\",
+      "seed": 69,
+      "raw": "p_{\\nu}^{\\prime}T_{\\mu\\nu}=\\partial_{\\mu}^{\\mu},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "E\\approx\\frac{m_{P}c^{2}}{\\lambda}",
+      "prefix": "E\\approx\\frac{m_{",
+      "seed": 70,
+      "raw": "E\\approx\\frac{m_{n}^{2}}{\\frac{1}{2}}\\frac{1}{2\\pi}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\lambda_{1}=h_{1}\\epsilon_{1}h_{1}^{-1}.",
+      "prefix": "\\lambda_{1}=h_{1}\\ep",
+      "seed": 71,
+      "raw": "\\lambda_{1}=h_{1}\\epsilon_{1}^{2}\\pi i_{2}\\pi i i\\pi i A_{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "G(z)={\\frac{1}{N}}\\sum_{i}{\\frac{1}{z-\\epsilon_{i}-G(z)}}",
+      "prefix": "G(z)={\\frac{1}{N}}\\sum_{i}{\\",
+      "seed": 72,
+      "raw": "G(z)={\\frac{1}{N}}\\sum_{i}{\\frac{1}{2}}\\frac{1}{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "|z,t\\rangle=exp(-iH_{R}t)|z\\rangle=e^{-it/2}|ze^{-it}\\rangle,",
+      "prefix": "|z,t\\rangle=exp(-iH_{R}t)|z\\ra",
+      "seed": 73,
+      "raw": "|z,t\\rangle=exp(-iH_{R}t)|z\\rangle=0,",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "xy=\\Lambda_{N=2}^{4N_{c}+4}v^{-4}.",
+      "prefix": "xy=\\Lambda_{N=2}^",
+      "seed": 74,
+      "raw": "xy=\\Lambda_{N=2}^{2}+\\frac{1}{\\frac{1}{2}}\\frac{2}{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\epsilon^{ijk}\\nabla^{2}\\partial_{j}C_{kT}=-\\nabla^{2}\\pi^{i}",
+      "prefix": "\\epsilon^{ijk}\\nabla^{2}\\parti",
+      "seed": 75,
+      "raw": "\\epsilon^{ijk}\\nabla^{2}\\partial i\\partial A^{i}\\partial A.",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\dot{\\Sigma}=h^{'}(u),\\quad\\dot{u}=-hH.",
+      "prefix": "\\dot{\\Sigma}=h^{'}(",
+      "seed": 76,
+      "raw": "\\dot{\\Sigma}=h^{'}(\\pi)+\\frac{\\pi}{\\pi}\\sim\\phi^{2},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "ds_{4}^{2}=N^{2}(t,0)-a(t,0)^{2}\\gamma_{ij}dx^{i}dx^{j}",
+      "prefix": "ds_{4}^{2}=N^{2}(t,0)-a(t,0",
+      "seed": 77,
+      "raw": "ds_{4}^{2}=N^{2}(t,0)-a(t,0)dy^{2}dx^{2}+dx^{2}dx^{2}dx^{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "R(z,\\omega)=\\sum_{m,n=0}^{\\infty}R_{mn}(a)z^{-m}\\omega^{-n}",
+      "prefix": "R(z,\\omega)=\\sum_{m,n=0}^{\\in",
+      "seed": 78,
+      "raw": "R(z,\\omega)=\\sum_{m,n=0}^{\\infty}(\\su),",
+      "eos": true,
+      "error": "R(z,\\omega)=\\sum_{m,n=0}^{\\infty}(\\su),\n                                  ^\nParseFatalException: Unknown symbol: \\su, found '\\'  (at char 34), (line:1, col:35)",
+      "exact": false
+    },
+    {
+      "original": "\\frac{\\partial j^{\\nu}}{\\partial x^{\\nu}}=0",
+      "prefix": "\\frac{\\partial j^{\\nu",
+      "seed": 79,
+      "raw": "\\frac{\\partial j^{\\nu}}{\\partial g}\\partial g^{\\mu}=0.",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "-\\partial_{t}^{2}z(x,t)+\\partial_{x}^{2}z(x,t)=0\\quad.",
+      "prefix": "-\\partial_{t}^{2}z(x,t)+\\pa",
+      "seed": 80,
+      "raw": "-\\partial_{t}^{2}z(x,t)+\\partial_{t}(x)=0.",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\partial\\Sigma_{3}=\\Sigma_{2}^{1}\\cup\\Sigma_{2}^{2}.",
+      "prefix": "\\partial\\Sigma_{3}=\\Sigma_",
+      "seed": 81,
+      "raw": "\\partial\\Sigma_{3}=\\Sigma_{1}^{2}\\partial_{2}\\partial_{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\omega_{+}=-B-\\Lambda,\\quad\\omega_{-}=B-\\Lambda",
+      "prefix": "\\omega_{+}=-B-\\Lambda,\\",
+      "seed": 82,
+      "raw": "\\omega_{+}=-B-\\Lambda,\\quad a=\\frac{1}{\\pi}\\sin_{\\mu},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "e^{-2\\sigma(\\eta(y))}=2\\kappa\\eta(y)=\\kappa^{2}y^{2}.",
+      "prefix": "e^{-2\\sigma(\\eta(y))}=2\\ka",
+      "seed": 83,
+      "raw": "e^{-2\\sigma(\\eta(y))}=2\\kappa i\\pi i\\epsilon(\\psi)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\varphi\\equiv2\\Phi-\\mathrm{ln}\\sqrt{g}",
+      "prefix": "\\varphi\\equiv2\\Phi-",
+      "seed": 84,
+      "raw": "\\varphi\\equiv2\\Phi-\\phi_{\\mu}=\\phi_{\\mu}^{\\mu}\\phi_{\\mu}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "G^{-2}(k)=\\frac{k^{4}}{k^{2}+m^{2}}",
+      "prefix": "G^{-2}(k)=\\frac{k",
+      "seed": 85,
+      "raw": "G^{-2}(k)=\\frac{k}{\\pi}\\sqrt{\\frac{1}{2}}\\frac{1}{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\sum_{\\alpha}p_{\\alpha}^{I}n_{\\alpha i}=0.",
+      "prefix": "\\sum_{\\alpha}p_{\\alph",
+      "seed": 86,
+      "raw": "\\sum_{\\alpha}p_{\\alpha}=\\alpha_{\\alpha}^{\\beta}\\beta_{\\beta}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "|\\frac{M_{0}^{(+)}(k)}{M_{0}^{(-)}(k)}|\\leq5/3.",
+      "prefix": "|\\frac{M_{0}^{(+)}(k)}{",
+      "seed": 87,
+      "raw": "|\\frac{M_{0}^{(+)}(k)}{\\frac{1}{2}}\\frac{1}{2\\pi}=0.",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "l_{+}(\\tilde{\\tau})=\\pi\\sqrt{H^{2}r_{+}^{2}(\\tilde{\\tau})-1}.",
+      "prefix": "l_{+}(\\tilde{\\tau})=\\pi\\sqrt{H",
+      "seed": 88,
+      "raw": "l_{+}(\\tilde{\\tau})=\\pi\\sqrt{H}\\frac{1}{\\pi}\\pi i\\pi t t}",
+      "eos": true,
+      "error": "$l_{+}(\\tilde{\\tau})=\\pi\\sqrt{H}\\frac{1}{\\pi}\\pi i\\pi t t}$\n^\nParseException: Expected end of text, found '$'  (at char 0), (line:1, col:1)",
+      "exact": false
+    },
+    {
+      "original": "J_{\\phi}=-kU^{-1}\\partial_{\\phi}U=J_{\\phi}^{a}T_{a}.",
+      "prefix": "J_{\\phi}=-kU^{-1}\\partial_",
+      "seed": 89,
+      "raw": "J_{\\phi}=-kU^{-1}\\partial_{\\phi}\\phi_{\\phi}^{\\phi}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\xi=\\frac{g_{c}}{g}(1-a^{2}x)",
+      "prefix": "\\xi=\\frac{g_{c",
+      "seed": 90,
+      "raw": "\\xi=\\frac{g_{c}}{\\pi}\\sqrt{\\frac{\\pi}}\\sqrt{\\sqrt{2}}",
+      "eos": true,
+      "error": "\\xi=\\frac{g_{c}}{\\pi}\\sqrt{\\frac{\\pi}}\\sqrt{\\sqrt{2}}\n                                ^\nParseSyntaxException: Expected required_group, found '{'  (at char 32), (line:1, col:33)",
+      "exact": false
+    },
+    {
+      "original": "n(R_{1}(\\infty)-R_{1}(-\\infty))+R_{n}(\\infty)-R_{n}(-\\infty)",
+      "prefix": "n(R_{1}(\\infty)-R_{1}(-\\infty)",
+      "seed": 91,
+      "raw": "n(R_{1}(\\infty)-R_{1}(-\\infty)dy_{1}(x)dy_{0}(x)x_{0}(x)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\sum_{\\Delta X\\in\\Lambda}e^{ip\\cdot\\Delta X}",
+      "prefix": "\\sum_{\\Delta X\\in\\Lamb",
+      "seed": 92,
+      "raw": "\\sum_{\\Delta X\\in\\Lambda}=\\frac{1}{\\pi}\\sim\\frac{1}{\\pi}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "t_{u}=t_{v}={\\frac{\\pi}{12}}{\\frac{1}{(8\\pi M)^{2}}}.",
+      "prefix": "t_{u}=t_{v}={\\frac{\\pi}{12",
+      "seed": 93,
+      "raw": "t_{u}=t_{v}={\\frac{\\pi}{12}}\\pi i\\pi i\\pi i\\pi i\\pi i\\pi ti",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\alpha=-3.47,\\quad-2.47,\\quad-1.48,\\quad-0.48,\\quad-0.52,",
+      "prefix": "\\alpha=-3.47,\\quad-2.47,\\qua",
+      "seed": 94,
+      "raw": "\\alpha=-3.47,\\quad-2.47,\\quad a=1,\\quad ad\\beta=0,\\quad ad.",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\varepsilon=\\gamma_{0}^{-2}\\frac{\\sigma}{c}\\in\\langle0,1).",
+      "prefix": "\\varepsilon=\\gamma_{0}^{-2}\\f",
+      "seed": 95,
+      "raw": "\\varepsilon=\\gamma_{0}^{-2}\\frac{2}{\\pi}\\sin_{0}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "f_{i[j,l]}=f_{[ij,l]}\\quad,",
+      "prefix": "f_{i[j,l]}=f_",
+      "seed": 96,
+      "raw": "f_{i[j,l]}=f_{i}^{i}(\\pi)\\pi i\\pi i\\pi i\\pi i\\pi i\\pi i t_{j},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "p_{N,k}=\\xi_{N,k}+\\tilde{p}_{N,k}",
+      "prefix": "p_{N,k}=\\xi_{N,k",
+      "seed": 97,
+      "raw": "p_{N,k}=\\xi_{N,k}^{2}+\\frac{1}{2}\\pi_{k}^{2},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "r^{\\prime}=2(\\Lambda r^{2}-M)p+2p_{v}",
+      "prefix": "r^{\\prime}=2(\\Lamb",
+      "seed": 98,
+      "raw": "r^{\\prime}=2(\\Lambda)^{\\prime}(\\phi)\\phi(\\phi)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "-\\partial_{v}^{2}\\phi=a^{2}\\delta(v-v_{0})+\\cdots",
+      "prefix": "-\\partial_{v}^{2}\\phi=a^",
+      "seed": 99,
+      "raw": "-\\partial_{v}^{2}\\phi=a^{2}\\phi^{2}\\phi^{2}\\phi^{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "[{\\hat{\\Omega}},{\\hat{\\Omega}}]=2{\\hat{\\Omega}}^{2}=0,",
+      "prefix": "[{\\hat{\\Omega}},{\\hat{\\Omeg",
+      "seed": 100,
+      "raw": "[{\\hat{\\Omega}},{\\hat{\\Omega}}_{\\beta}]=\\sint d^{\\alpha},",
+      "eos": true,
+      "error": "[{\\hat{\\Omega}},{\\hat{\\Omega}}_{\\beta}]=\\sint d^{\\alpha},\n                                        ^\nParseFatalException: Unknown symbol: \\sint, found '\\'  (at char 40), (line:1, col:41)",
+      "exact": false
+    },
+    {
+      "original": "M_{j}=M|j|,\\qquad\\alpha_{j}=(-1)^{j}.",
+      "prefix": "M_{j}=M|j|,\\qquad\\",
+      "seed": 101,
+      "raw": "M_{j}=M|j|,\\qquad\\quad q_{j}=\\frac{1}{2}\\pi A_{j}\\rangle=0",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "A_{if}[\\tilde{\\Gamma}_{c}]=\\sum_{n=0}^{N-1}S^{n},",
+      "prefix": "A_{if}[\\tilde{\\Gamma}_{c",
+      "seed": 102,
+      "raw": "A_{if}[\\tilde{\\Gamma}_{c},\\quad g_{i}]=\\frac{1}{2}\\pi i\\pi ti.",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "s_{k}=(n-k)/m,\\qquad k=0,1,2,\\ldots,n-1,n+1,\\dots.",
+      "prefix": "s_{k}=(n-k)/m,\\qquad k=0,",
+      "seed": 103,
+      "raw": "s_{k}=(n-k)/m,\\qquad k=0,\\quad i=1,\\quad k=1,\\quad k=0,",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "a(b_{0})=z^{-1/4}(b_{0})=4/\\pi",
+      "prefix": "a(b_{0})=z^{-1/",
+      "seed": 104,
+      "raw": "a(b_{0})=z^{-1/2}+\\frac{2}{2}(\\pi)\\sqrt{g}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "f(t)=-\\frac{V(t+\\tau)-V(t-\\tau)}{x(t+\\tau)-x(t-\\tau)}",
+      "prefix": "f(t)=-\\frac{V(t+\\tau)-V(t-",
+      "seed": 105,
+      "raw": "f(t)=-\\frac{V(t+\\tau)-V(t-\\tau)}{\\tilde{x}}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "R=\\frac{6{Q}^{2}G^{2}-4GMx}{x^{4}},",
+      "prefix": "R=\\frac{6{Q}^{2}G",
+      "seed": 106,
+      "raw": "R=\\frac{6{Q}^{2}G_{2}}{\\frac{1}{2}}\\frac{1}{2\\pi}\\simega R",
+      "eos": true,
+      "error": "R=\\frac{6{Q}^{2}G_{2}}{\\frac{1}{2}}\\frac{1}{2\\pi}\\simega R\n                                                 ^\nParseFatalException: Unknown symbol: \\simega, found '\\'  (at char 49), (line:1, col:50)",
+      "exact": false
+    },
+    {
+      "original": "g(s(\\tau),t(\\tau))Yg(s(\\tau),t(\\tau))^{-1}",
+      "prefix": "g(s(\\tau),t(\\tau))Yg(",
+      "seed": 107,
+      "raw": "g(s(\\tau),t(\\tau))Yg(x)=\\frac{1}{\\pi}(x),",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\Delta=-2{\\frac{1\\mp\\sqrt{q}}{(2\\mp\\sqrt{q})^{2}}}",
+      "prefix": "\\Delta=-2{\\frac{1\\mp\\sqrt",
+      "seed": 108,
+      "raw": "\\Delta=-2{\\frac{1\\mp\\sqrt{\\mu}}{\\mu}}\\delta\\delta g,",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "K_{i}\\rightarrow K_{i}+\\Lambda_{i}.",
+      "prefix": "K_{i}\\rightarrow ",
+      "seed": 109,
+      "raw": "K_{i}\\rightarrow g_{i}=\\frac{\\pi}{\\pi}\\phi_{i}\\phi_{i}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "ds_{3}^{2}=-n^{2}(t,y)dt^{2}+a^{2}(t,y)f^{2}(r)dr^{2}+dy^{2}",
+      "prefix": "ds_{3}^{2}=-n^{2}(t,y)dt^{2}+a",
+      "seed": 110,
+      "raw": "ds_{3}^{2}=-n^{2}(t,y)dt^{2}+a^{2}dx^{2}dx^{2}dx^{2}dx^{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "f(r)=1-\\frac{C}{r^{7}}-\\frac{\\Lambda}{36}r^{2}",
+      "prefix": "f(r)=1-\\frac{C}{r^{7}}-",
+      "seed": 111,
+      "raw": "f(r)=1-\\frac{C}{r^{7}}-\\frac{1}{2}\\sqrt{2}(r)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "{\\frac{1}{\\lambda_{A}}}={\\frac{R_{B}}{\\lambda_{B}}}",
+      "prefix": "{\\frac{1}{\\lambda_{A}}}={",
+      "seed": 112,
+      "raw": "{\\frac{1}{\\lambda_{A}}}={\\frac{1}{2}}\\frac{2\\pi}{\\sqrtial g}",
+      "eos": true,
+      "error": "{\\frac{1}{\\lambda_{A}}}={\\frac{1}{2}}\\frac{2\\pi}{\\sqrtial g}\n                                                      ^\nParseSyntaxException: Expected required_group, found 'ial'  (at char 54), (line:1, col:55)",
+      "exact": false
+    },
+    {
+      "original": "\\Psi_{y}=\\Psi_{xx}-2(\\Psi\\Psi^{*})\\Psi_{x}",
+      "prefix": "\\Psi_{y}=\\Psi_{xx}-2(",
+      "seed": 113,
+      "raw": "\\Psi_{y}=\\Psi_{xx}-2(x)\\psi_{x}(x)\\psi(x)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\sum_{i=1}^{r}a_{i}E_{i}+E_{0}=E,",
+      "prefix": "\\sum_{i=1}^{r}a_",
+      "seed": 114,
+      "raw": "\\sum_{i=1}^{r}a_{i}^{i}\\partial_{i}^{i}=0,",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\frac{\\partial S}{\\partial t}\\pm\\omega=0",
+      "prefix": "\\frac{\\partial S}{\\p",
+      "seed": 115,
+      "raw": "\\frac{\\partial S}{\\partial x}\\partial A_{\\partial}\\partial x",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "{\\frac{dG}{2\\pi}}=\\delta(Y)\\sqrt{\\hat{A}(Y)}ch(TX).",
+      "prefix": "{\\frac{dG}{2\\pi}}=\\delta(",
+      "seed": 116,
+      "raw": "{\\frac{dG}{2\\pi}}=\\delta(\\delta)\\delta^{2},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "m_{1/2}\\sim\\frac{\\epsilon T}{S}m_{3/2}.",
+      "prefix": "m_{1/2}\\sim\\frac{\\e",
+      "seed": 117,
+      "raw": "m_{1/2}\\sim\\frac{\\epsilon}{\\sqrt{2}}\\sqrt{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "f_{abc}f_{dec}+f_{adc}f_{ebc}+f_{aec}f_{bdc}=0\\quad,",
+      "prefix": "f_{abc}f_{dec}+f_{adc}f_{e",
+      "seed": 118,
+      "raw": "f_{abc}f_{dec}+f_{adc}f_{e}=\\frac{d}{d}(x)dx^{a},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "a^{4}v^{3}z-2a^{2}(\\lambda-k)v(vz-1)+a^{2}(vz-1)^{2}=0",
+      "prefix": "a^{4}v^{3}z-2a^{2}(\\lambda-",
+      "seed": 119,
+      "raw": "a^{4}v^{3}z-2a^{2}(\\lambda-1)=\\frac{1}{2}(\\lambda)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "X^{(I)}(\\sigma,0)=0=Y^{(I)}(\\sigma,0)=T^{(I)}(0)",
+      "prefix": "X^{(I)}(\\sigma,0)=0=Y^{(",
+      "seed": 120,
+      "raw": "X^{(I)}(\\sigma,0)=0=Y^{(\\frac{1}{2}}\\frac{1}{2\\pi})",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\epsilon_{\\mu}^{A}=\\partial_{\\mu}\\lambda^{A}",
+      "prefix": "\\epsilon_{\\mu}^{A}=\\pa",
+      "seed": 121,
+      "raw": "\\epsilon_{\\mu}^{A}=\\partial_{\\mu}\\partial_{\\mu}^{\\mu}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\cdot F_{\\nu_{1}\\nu_{2}}\\cdots F_{\\nu_{2k-1}\\nu_{2k}}\\quad.",
+      "prefix": "\\cdot F_{\\nu_{1}\\nu_{2}}\\cdot",
+      "seed": 122,
+      "raw": "\\cdot F_{\\nu_{1}\\nu_{2}}\\cdot\\delta_{\\mu}=0,",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "(\\Lambda G)(\\mu)\\sim\\tilde{k}_{c}^{-2}(l_{0}\\mu)^{\\gamma},",
+      "prefix": "(\\Lambda G)(\\mu)\\sim\\tilde{k}",
+      "seed": 123,
+      "raw": "(\\Lambda G)(\\mu)\\sim\\tilde{k}(\\tilde{\\mu})=\\dot{\\mu}(x)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "29G_{\\mu\\nu}\\rightarrow U(x)G_{\\mu\\nu}U^{-1}(x)",
+      "prefix": "29G_{\\mu\\nu}\\rightarrow",
+      "seed": 124,
+      "raw": "29G_{\\mu\\nu}\\rightarrow g_{\\mu\\nu}\\partial_{\\mu}\\partial_{\\n}",
+      "eos": true,
+      "error": "29G_{\\mu\\nu}\\rightarrow g_{\\mu\\nu}\\partial_{\\mu}\\partial_{\\n}\n                                                          ^\nParseSyntaxException: Unknown symbol: \\n, found '\\'  (at char 58), (line:1, col:59)",
+      "exact": false
+    },
+    {
+      "original": "S=S^{(0)}[F]+S^{(2)}[F,(\\partial F)^{2}]+\\dots",
+      "prefix": "S=S^{(0)}[F]+S^{(2)}[F,",
+      "seed": 125,
+      "raw": "S=S^{(0)}[F]+S^{(2)}[F,\\quad a_{1}]=0,",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "dv=\\rho(x,\\theta)d^{N}xd^{N}\\theta.",
+      "prefix": "dv=\\rho(x,\\theta)",
+      "seed": 126,
+      "raw": "dv=\\rho(x,\\theta)\\rho(x),",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "s_{i}(\\lambda)=\\sum_{m=1}^{2g+2}\\lambda_{m}^{i}.",
+      "prefix": "s_{i}(\\lambda)=\\sum_{m=1",
+      "seed": 127,
+      "raw": "s_{i}(\\lambda)=\\sum_{m=1}^{2}(\\lambda)^{2}(\\lambda)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "g_{i}^{2}=\\frac{Ne^{2}m_{i}^{2}}{2trm^{2}}",
+      "prefix": "g_{i}^{2}=\\frac{Ne^{2",
+      "seed": 128,
+      "raw": "g_{i}^{2}=\\frac{Ne^{2}}{\\pi}\\frac{1}{\\pi}\\sqrt{\\pi}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\nu({K^{j+1}})=\\nu({K_{+}^{j}})-\\nu({K_{-}^{j}}),",
+      "prefix": "\\nu({K^{j+1}})=\\nu({K_{+",
+      "seed": 129,
+      "raw": "\\nu({K^{j+1}})=\\nu({K_{+}}^{2})\\delta_{i}^{i}\\delta_{i}^{i}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "X(u)=\\frac{x_{1}}{b_{1}ec+2((c,e))}(B(u)(cc-bb)-ee).",
+      "prefix": "X(u)=\\frac{x_{1}}{b_{1}ec+",
+      "seed": 130,
+      "raw": "X(u)=\\frac{x_{1}}{b_{1}ec+\\sqrt{2}}\\frac{1}{2\\pi}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\alpha=\\pm q\\sqrt{\\frac{2}{D-2}}.",
+      "prefix": "\\alpha=\\pm q\\sqr",
+      "seed": 131,
+      "raw": "\\alpha=\\pm q\\sqrt{\\frac{1}{\\pi}}\\sqrt{\\frac{1}}\\sqrt{2}",
+      "eos": true,
+      "error": "\\alpha=\\pm q\\sqrt{\\frac{1}{\\pi}}\\sqrt{\\frac{1}}\\sqrt{2}\n                                           ^\nParseSyntaxException: Expected required_group, found '{'  (at char 43), (line:1, col:44)",
+      "exact": false
+    },
+    {
+      "original": "g^{k_{1}}h^{k_{2}}=\\omega^{k_{1}k_{2}}h^{k_{2}}g^{k_{1}}",
+      "prefix": "g^{k_{1}}h^{k_{2}}=\\omega^{k",
+      "seed": 132,
+      "raw": "g^{k_{1}}h^{k_{2}}=\\omega^{k}\\phi^{2}\\phi^{k},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "e^{nr}=(A^{++})^{n}(A^{+-})^{r}e^{0}",
+      "prefix": "e^{nr}=(A^{++})^{n",
+      "seed": 133,
+      "raw": "e^{nr}=(A^{++})^{n}+\\frac{2}{\\pi}(\\pi)de{d}^{n}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "p_{0}^{2}=p_{3}^{2}+P^{2}+c{\\frac{1}{\\theta^{2}P^{2}}}",
+      "prefix": "p_{0}^{2}=p_{3}^{2}+P^{2}+c",
+      "seed": 134,
+      "raw": "p_{0}^{2}=p_{3}^{2}+P^{2}+c_{2}^{2}+\\frac{2}{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "k_{22}+1/k_{22}=2\\alpha_{1}",
+      "prefix": "k_{22}+1/k_{2",
+      "seed": 135,
+      "raw": "k_{22}+1/k_{2}^{2}+\\frac{1}{2}\\pi i_{2}^{2}+\\frac{2}{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "a_{0}=1,a_{1},\\cdots,a_{i-1},a_{i+2},\\cdots a_{n}",
+      "prefix": "a_{0}=1,a_{1},\\cdots,a_{",
+      "seed": 136,
+      "raw": "a_{0}=1,a_{1},\\cdots,a_{1},\\quad a_{2}=0,\\quad a_{2},",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "|z_{0}|^{2}+\\ldots+|z_{n}|^{2}=1,",
+      "prefix": "|z_{0}|^{2}+\\ldo",
+      "seed": 137,
+      "raw": "|z_{0}|^{2}+\\ldots^{2}=\\frac{1}{2}\\pi i\\pi i\\pi i\\pi i\\pi i",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "2\\nu+1=\\alpha(\\nu)-\\beta(\\nu)-\\delta(\\nu)",
+      "prefix": "2\\nu+1=\\alpha(\\nu)-\\",
+      "seed": 138,
+      "raw": "2\\nu+1=\\alpha(\\nu)-\\beta_{\\mu}(\\nu)\\beta_{\\mu}(\\nu)",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\epsilon\\sim(K_{F}\\rho^{2})^{-1/2}\\sim\\ell^{-1/2}.",
+      "prefix": "\\epsilon\\sim(K_{F}\\rho^{2",
+      "seed": 139,
+      "raw": "\\epsilon\\sim(K_{F}\\rho^{2})\\simeq\\sigma_{a}(\\pi i_{j})",
+      "eos": true,
+      "error": null,
+      "exact": false
+    },
+    {
+      "original": "\\frac{d}{dr}I_{n}=nI_{n-1}-(2K+n)I_{n+1}.",
+      "prefix": "\\frac{d}{dr}I_{n}=nI",
+      "seed": 140,
+      "raw": "\\frac{d}{dr}I_{n}=nI_{n}^{n}+\\frac{1}\\sqrt{2}\\sqrt{2}",
+      "eos": true,
+      "error": "\\frac{d}{dr}I_{n}=nI_{n}^{n}+\\frac{1}\\sqrt{2}\\sqrt{2}\n                                  ^\nParseSyntaxException: Expected \\frac{num}{den}, found '{'  (at char 34), (line:1, col:35)",
+      "exact": false
+    },
+    {
+      "original": "ds_{5}^{2}=dq^{2}+e^{2T}dx_{\\mu}dx^{\\mu}.",
+      "prefix": "ds_{5}^{2}=dq^{2}+e^",
+      "seed": 141,
+      "raw": "ds_{5}^{2}=dq^{2}+e^{2}dx^{2}+dx^{2}dx^{2}dx^{2}dx^{2}dx^{2}",
+      "eos": true,
+      "error": null,
+      "exact": false
+    }
+  ]
+}

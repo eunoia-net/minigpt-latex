@@ -1,0 +1,10 @@
+{
+  "source": "https://im2markup.yuntiandeng.com/data/im2latex_formulas.norm.lst",
+  "source_sha256": "5f86f637c486128fae8e9f79b2aa1ce7c49af60626448267a564e8861d570c07",
+  "source_lines": 103559,
+  "split_sizes": {
+    "train": 8714,
+    "validation": 1082,
+    "test": 1143
+  }
+}

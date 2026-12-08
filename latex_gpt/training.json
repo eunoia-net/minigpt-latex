@@ -1,0 +1,52 @@
+[
+  {
+    "step": 100,
+    "validation_loss": 2.4180219084480123,
+    "validation_accuracy": 0.39672486929071715
+  },
+  {
+    "step": 200,
+    "validation_loss": 2.131179028944091,
+    "validation_accuracy": 0.4633520765512479
+  },
+  {
+    "step": 300,
+    "validation_loss": 1.9667408649933413,
+    "validation_accuracy": 0.5049422906185262
+  },
+  {
+    "step": 400,
+    "validation_loss": 1.8250332794234612,
+    "validation_accuracy": 0.5392917036598599
+  },
+  {
+    "step": 500,
+    "validation_loss": 1.7201400385037486,
+    "validation_accuracy": 0.5672289632041038
+  },
+  {
+    "step": 600,
+    "validation_loss": 1.6704800916891709,
+    "validation_accuracy": 0.5799348919798757
+  },
+  {
+    "step": 700,
+    "validation_loss": 1.6258926173339314,
+    "validation_accuracy": 0.5893262306402288
+  },
+  {
+    "step": 800,
+    "validation_loss": 1.5844388253004156,
+    "validation_accuracy": 0.5985005425668344
+  },
+  {
+    "step": 900,
+    "validation_loss": 1.5580949102760926,
+    "validation_accuracy": 0.6018151326822532
+  },
+  {
+    "step": 1000,
+    "validation_loss": 1.5283469278501713,
+    "validation_accuracy": 0.6095689059879649
+  }
+]
